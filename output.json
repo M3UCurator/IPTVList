@@ -11,7 +11,7 @@
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-11-28T20:45:59Z"
+    "fetchedAt": "2026-11-29T01:53:18Z"
   },
   {
     "name": "Newslive SA",
@@ -25,7 +25,7 @@
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-11-28T20:46:03Z"
+    "fetchedAt": "2026-11-29T01:53:21Z"
   },
   {
     "name": "Newsroom Africa",
@@ -39,7 +39,7 @@
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-11-28T20:46:06Z"
+    "fetchedAt": "2026-11-29T01:53:25Z"
   },
   {
     "name": "BBC News",
@@ -53,7 +53,7 @@
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-11-28T20:46:10Z"
+    "fetchedAt": "2026-11-29T01:53:28Z"
   },
   {
     "name": "CNN",
@@ -67,7 +67,7 @@
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-11-28T20:46:14Z"
+    "fetchedAt": "2026-11-29T01:53:33Z"
   },
   {
     "name": "Al Jazeera English",
@@ -75,13 +75,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "7gmn_0b17AU",
-    "url": "https://www.youtube.com/watch?v=7gmn_0b17AU",
+    "videoId": "gCNeDWCI0vo",
+    "url": "https://www.youtube.com/watch?v=gCNeDWCI0vo",
     "title": null,
     "thumbnail": null,
     "startedAt": null,
-    "viewers": null,
-    "fetchedAt": "2026-11-28T20:46:18Z"
+    "viewers": 4057,
+    "fetchedAt": "2026-11-29T01:53:37Z"
   },
   {
     "name": "DW News",
@@ -89,13 +89,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "-ZOE27_woWc",
-    "url": "https://www.youtube.com/watch?v=-ZOE27_woWc",
+    "videoId": "3_yt74VBQn4",
+    "url": "https://www.youtube.com/watch?v=3_yt74VBQn4",
     "title": null,
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-11-28T20:46:22Z"
+    "fetchedAt": "2026-11-29T01:53:41Z"
   },
   {
     "name": "Sky News",
@@ -103,13 +103,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "8vsv8Uwb1v4",
-    "url": "https://www.youtube.com/watch?v=8vsv8Uwb1v4",
-    "title": "The Wrap with Gillian Joseph | Saturday 28 November 2026",
-    "thumbnail": "https://i.ytimg.com/vi/8vsv8Uwb1v4/maxresdefault.jpg?v=6b0ae047",
-    "startedAt": "2026-11-28T22:00:00+00:00",
+    "videoId": "y1gs8O0sDOY",
+    "url": "https://www.youtube.com/watch?v=y1gs8O0sDOY",
+    "title": "Full coverage | Spain heads to polls in snap election",
+    "thumbnail": "https://i.ytimg.com/vi/y1gs8O0sDOY/maxresdefault.jpg?v=6b0af4e1",
+    "startedAt": "2026-11-29T08:30:00+00:00",
     "viewers": null,
-    "fetchedAt": "2026-11-28T20:46:26Z"
+    "fetchedAt": "2026-11-29T01:53:44Z"
   },
   {
     "name": "France 24 English",
@@ -117,13 +117,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "6ifuuQGbhds",
-    "url": "https://www.youtube.com/watch?v=6ifuuQGbhds",
+    "videoId": "H8AGc-LE9gE",
+    "url": "https://www.youtube.com/watch?v=H8AGc-LE9gE",
     "title": null,
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-11-28T20:46:29Z"
+    "fetchedAt": "2026-11-29T01:53:48Z"
   },
   {
     "name": "Reuters",
@@ -137,7 +137,7 @@
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-11-28T20:46:33Z"
+    "fetchedAt": "2026-11-29T01:53:52Z"
   },
   {
     "name": "The New York Times",
@@ -151,7 +151,7 @@
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-11-28T20:46:37Z"
+    "fetchedAt": "2026-11-29T01:53:56Z"
   },
   {
     "name": "Al Jazeera Mubasher",
@@ -165,6 +165,6 @@
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-11-28T20:46:40Z"
+    "fetchedAt": "2026-11-29T01:54:00Z"
   }
 ]
