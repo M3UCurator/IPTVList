@@ -2,86 +2,86 @@
   {
     "name": "SABC Digital News",
     "group": "News",
-    "source": "youtube",
+    "source": null,
     "source_id": null,
-    "live": true,
-    "videoId": "NLytYOa3sRQ",
-    "url": "https://www.youtube.com/watch?v=NLytYOa3sRQ",
+    "live": false,
+    "videoId": null,
+    "url": null,
     "title": null,
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-11-30T10:19:42Z"
+    "fetchedAt": "2026-11-30T23:34:35Z"
   },
   {
     "name": "Newslive SA",
     "group": "News",
-    "source": "youtube",
+    "source": null,
     "source_id": null,
-    "live": true,
-    "videoId": "b8FS1W9Uj2Q",
-    "url": "https://www.youtube.com/watch?v=b8FS1W9Uj2Q",
+    "live": false,
+    "videoId": null,
+    "url": null,
     "title": null,
     "thumbnail": null,
     "startedAt": null,
-    "viewers": 2059,
-    "fetchedAt": "2026-11-30T10:19:46Z"
+    "viewers": null,
+    "fetchedAt": "2026-11-30T23:35:56Z"
   },
   {
     "name": "Newsroom Africa",
     "group": "News",
-    "source": "youtube",
+    "source": null,
     "source_id": null,
-    "live": true,
-    "videoId": "oo9eq0UoaDw",
-    "url": "https://www.youtube.com/watch?v=oo9eq0UoaDw",
+    "live": false,
+    "videoId": null,
+    "url": null,
     "title": null,
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-11-30T10:19:50Z"
+    "fetchedAt": "2026-11-30T23:37:17Z"
   },
   {
     "name": "BBC News",
     "group": "News",
-    "source": "youtube",
+    "source": null,
     "source_id": null,
-    "live": true,
-    "videoId": "T3HI3a0BTCA",
-    "url": "https://www.youtube.com/watch?v=T3HI3a0BTCA",
+    "live": false,
+    "videoId": null,
+    "url": null,
     "title": null,
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-11-30T10:19:53Z"
+    "fetchedAt": "2026-11-30T23:38:38Z"
   },
   {
     "name": "CNN",
     "group": "News",
-    "source": "youtube",
+    "source": null,
     "source_id": null,
-    "live": true,
-    "videoId": "Y0IA-KZcdG0",
-    "url": "https://www.youtube.com/watch?v=Y0IA-KZcdG0",
+    "live": false,
+    "videoId": null,
+    "url": null,
     "title": null,
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-11-30T10:19:57Z"
+    "fetchedAt": "2026-11-30T23:39:59Z"
   },
   {
     "name": "Al Jazeera English",
     "group": "News",
-    "source": "youtube",
+    "source": null,
     "source_id": null,
-    "live": true,
-    "videoId": "u27IsAqM2P8",
-    "url": "https://www.youtube.com/watch?v=u27IsAqM2P8",
+    "live": false,
+    "videoId": null,
+    "url": null,
     "title": null,
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-11-30T10:20:01Z"
+    "fetchedAt": "2026-11-30T23:41:20Z"
   },
   {
     "name": "DW News",
@@ -89,13 +89,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "W8ZtqT6jCZM",
-    "url": "https://www.youtube.com/watch?v=W8ZtqT6jCZM",
+    "videoId": "Qr5wAjh27RM",
+    "url": "https://www.youtube.com/watch?v=Qr5wAjh27RM",
     "title": null,
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-11-30T10:20:05Z"
+    "fetchedAt": "2026-11-30T23:42:26Z"
   },
   {
     "name": "Sky News",
@@ -103,13 +103,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "qz4t5hlp1-8",
-    "url": "https://www.youtube.com/watch?v=qz4t5hlp1-8",
-    "title": null,
-    "thumbnail": null,
-    "startedAt": null,
-    "viewers": 474,
-    "fetchedAt": "2026-11-30T10:20:08Z"
+    "videoId": "8NwwlwzLJ4g",
+    "url": "https://www.youtube.com/watch?v=8NwwlwzLJ4g",
+    "title": "Mornings with Ridge and Frost | Tuesday 1 December 2026",
+    "thumbnail": "https://i.ytimg.com/vi/8NwwlwzLJ4g/maxresdefault.jpg?v=6b0d3c27",
+    "startedAt": "2026-12-01T06:00:00+00:00",
+    "viewers": null,
+    "fetchedAt": "2026-11-30T23:42:30Z"
   },
   {
     "name": "France 24 English",
@@ -117,13 +117,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "YjqL-vPd81M",
-    "url": "https://www.youtube.com/watch?v=YjqL-vPd81M",
+    "videoId": "HLfuR5Z4TGw",
+    "url": "https://www.youtube.com/watch?v=HLfuR5Z4TGw",
     "title": null,
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-11-30T10:20:12Z"
+    "fetchedAt": "2026-11-30T23:42:33Z"
   },
   {
     "name": "Reuters",
@@ -131,13 +131,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "mA1_vdZ8lUY",
-    "url": "https://www.youtube.com/watch?v=mA1_vdZ8lUY",
+    "videoId": "U2CBaLyuaaw",
+    "url": "https://www.youtube.com/watch?v=U2CBaLyuaaw",
     "title": null,
     "thumbnail": null,
     "startedAt": null,
-    "viewers": 73,
-    "fetchedAt": "2026-11-30T10:20:16Z"
+    "viewers": null,
+    "fetchedAt": "2026-11-30T23:42:37Z"
   },
   {
     "name": "The New York Times",
@@ -145,13 +145,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "NhhNU5EHok4",
-    "url": "https://www.youtube.com/watch?v=NhhNU5EHok4",
+    "videoId": "Gx4ds5GatZk",
+    "url": "https://www.youtube.com/watch?v=Gx4ds5GatZk",
     "title": null,
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-11-30T10:20:20Z"
+    "fetchedAt": "2026-11-30T23:42:41Z"
   },
   {
     "name": "Al Jazeera Mubasher",
@@ -159,12 +159,12 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "bNyUyrR0PHo",
-    "url": "https://www.youtube.com/watch?v=bNyUyrR0PHo",
+    "videoId": "x0EQQHIgtuA",
+    "url": "https://www.youtube.com/watch?v=x0EQQHIgtuA",
     "title": null,
     "thumbnail": null,
     "startedAt": null,
-    "viewers": 23437,
-    "fetchedAt": "2026-11-30T10:20:24Z"
+    "viewers": null,
+    "fetchedAt": "2026-11-30T23:42:44Z"
   }
 ]
