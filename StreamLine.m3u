@@ -25,6 +25,9 @@ https://sabctwota.cdn.mangomolo.com/adhc3/smil:adhc3.stream.smil/chunklist_b2000
 #EXTINF:-1 tvg-chno="007" tvg-id="SABC.Education.za" group-title="ZA" tvg-logo="https://admango.cdn.mangomolo.com/analytics/uploads/194/6684781786.jpg" , SABC Education 🇿🇦
 https://sabctretaed.cdn.mangomolo.com/edu/smil:edu.stream.smil/chunklist_b2000000_t64NzIwcA==.m3u8
 
+#EXTINF:-1 tvg-chno="" tvg-id="" group-title="ZA", SportsCast Africa 
+https://sabcpluscdn.sportscastafrica.com/sca/smil:sca.stream.smil/chunklist_b1600000_t64NzIwcA==.m3u8
+
 #EXTINF:-1 tvg-chno="008" tvg-id="WildEarth.za" tvg-logo="https://i.imgur.com/Vhv5gjN.png" group-title="TV" , Wild Earth
 https://wildearth-ono.amagi.tv/playlist/amg01290-wildearth-oando/playlist.m3u8
 
