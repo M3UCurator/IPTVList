@@ -5,13 +5,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "NLytYOa3sRQ",
-    "url": "https://www.youtube.com/watch?v=NLytYOa3sRQ",
+    "videoId": "ReVdZuBaBLM",
+    "url": "https://www.youtube.com/watch?v=ReVdZuBaBLM",
     "title": null,
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-04T17:45:02Z"
+    "fetchedAt": "2026-12-05T00:42:15Z"
   },
   {
     "name": "Newslive SA",
@@ -19,13 +19,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "ZXmTOqlFcKs",
-    "url": "https://www.youtube.com/watch?v=ZXmTOqlFcKs",
+    "videoId": "mHgd0cqw82M",
+    "url": "https://www.youtube.com/watch?v=mHgd0cqw82M",
     "title": null,
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-04T17:45:06Z"
+    "fetchedAt": "2026-12-05T00:42:18Z"
   },
   {
     "name": "Newsroom Africa",
@@ -39,7 +39,7 @@
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-04T17:45:09Z"
+    "fetchedAt": "2026-12-05T00:42:22Z"
   },
   {
     "name": "BBC News",
@@ -47,13 +47,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "XeOYymiNCgk",
-    "url": "https://www.youtube.com/watch?v=XeOYymiNCgk",
+    "videoId": "snJ_owZV8MA",
+    "url": "https://www.youtube.com/watch?v=snJ_owZV8MA",
     "title": null,
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-04T17:45:13Z"
+    "fetchedAt": "2026-12-05T00:42:25Z"
   },
   {
     "name": "CNN",
@@ -63,11 +63,11 @@
     "live": true,
     "videoId": "WLgWmIpbf58",
     "url": "https://www.youtube.com/watch?v=WLgWmIpbf58",
-    "title": "Trump delivers keynote address at Reagan National Defense Forum",
-    "thumbnail": "https://i.ytimg.com/vi/WLgWmIpbf58/maxresdefault.jpg?v=6b12c641",
-    "startedAt": "2026-12-05T00:00:00+00:00",
-    "viewers": null,
-    "fetchedAt": "2026-12-04T17:45:16Z"
+    "title": null,
+    "thumbnail": null,
+    "startedAt": null,
+    "viewers": 288,
+    "fetchedAt": "2026-12-05T00:42:29Z"
   },
   {
     "name": "Al Jazeera English",
@@ -75,13 +75,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "gCNeDWCI0vo",
-    "url": "https://www.youtube.com/watch?v=gCNeDWCI0vo",
+    "videoId": "pKmf6ONRpgU",
+    "url": "https://www.youtube.com/watch?v=pKmf6ONRpgU",
     "title": null,
     "thumbnail": null,
     "startedAt": null,
-    "viewers": 8395,
-    "fetchedAt": "2026-12-04T17:45:20Z"
+    "viewers": null,
+    "fetchedAt": "2026-12-05T00:42:33Z"
   },
   {
     "name": "DW News",
@@ -89,13 +89,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "e6BPRnQc3TI",
-    "url": "https://www.youtube.com/watch?v=e6BPRnQc3TI",
+    "videoId": "jYMBEtsJJMg",
+    "url": "https://www.youtube.com/watch?v=jYMBEtsJJMg",
     "title": null,
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-04T17:45:24Z"
+    "fetchedAt": "2026-12-05T00:42:36Z"
   },
   {
     "name": "Sky News",
@@ -103,13 +103,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "sui3El2CJLU",
-    "url": "https://www.youtube.com/watch?v=sui3El2CJLU",
-    "title": null,
-    "thumbnail": null,
-    "startedAt": null,
-    "viewers": 80,
-    "fetchedAt": "2026-12-04T17:45:28Z"
+    "videoId": "gzVhgrJebb4",
+    "url": "https://www.youtube.com/watch?v=gzVhgrJebb4",
+    "title": "Mornings with Jones and Melbourne | Saturday 5 December 2026",
+    "thumbnail": "https://i.ytimg.com/vi/gzVhgrJebb4/maxresdefault.jpg?v=6b12b7d2",
+    "startedAt": "2026-12-05T06:00:00+00:00",
+    "viewers": null,
+    "fetchedAt": "2026-12-05T00:42:40Z"
   },
   {
     "name": "France 24 English",
@@ -117,13 +117,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "_uRciiDeum8",
-    "url": "https://www.youtube.com/watch?v=_uRciiDeum8",
-    "title": null,
-    "thumbnail": null,
-    "startedAt": null,
+    "videoId": "017JgweqeC8",
+    "url": "https://www.youtube.com/watch?v=017JgweqeC8",
+    "title": "Dany Laferrière : \"Le premier pays d'un écrivain est sa bibliothèque\" • FRANCE 24",
+    "thumbnail": "https://i.ytimg.com/vi/017JgweqeC8/maxresdefault.jpg",
+    "startedAt": "2026-12-05T11:00:00+00:00",
     "viewers": null,
-    "fetchedAt": "2026-12-04T17:45:32Z"
+    "fetchedAt": "2026-12-05T00:42:44Z"
   },
   {
     "name": "Reuters",
@@ -131,13 +131,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "O-HwBBhpeHw",
-    "url": "https://www.youtube.com/watch?v=O-HwBBhpeHw",
+    "videoId": "XFwzwbgtO5o",
+    "url": "https://www.youtube.com/watch?v=XFwzwbgtO5o",
     "title": null,
     "thumbnail": null,
     "startedAt": null,
-    "viewers": 10,
-    "fetchedAt": "2026-12-04T17:45:35Z"
+    "viewers": 464,
+    "fetchedAt": "2026-12-05T00:42:47Z"
   },
   {
     "name": "The New York Times",
@@ -151,7 +151,7 @@
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-04T17:45:39Z"
+    "fetchedAt": "2026-12-05T00:42:51Z"
   },
   {
     "name": "Al Jazeera Mubasher",
@@ -165,6 +165,6 @@
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-04T17:45:43Z"
+    "fetchedAt": "2026-12-05T00:42:54Z"
   }
 ]
