@@ -5,13 +5,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "9r7-N6GuvcA",
-    "url": "https://www.youtube.com/watch?v=9r7-N6GuvcA",
+    "videoId": "NLytYOa3sRQ",
+    "url": "https://www.youtube.com/watch?v=NLytYOa3sRQ",
     "title": null,
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-06T15:53:27Z"
+    "fetchedAt": "2026-12-06T22:39:20Z"
   },
   {
     "name": "Newslive SA",
@@ -25,7 +25,7 @@
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-06T15:53:31Z"
+    "fetchedAt": "2026-12-06T22:39:24Z"
   },
   {
     "name": "Newsroom Africa",
@@ -39,7 +39,7 @@
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-06T15:53:34Z"
+    "fetchedAt": "2026-12-06T22:39:27Z"
   },
   {
     "name": "BBC News",
@@ -47,13 +47,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "lPBEzI7l3qo",
-    "url": "https://www.youtube.com/watch?v=lPBEzI7l3qo",
+    "videoId": "JtuI4tom9vM",
+    "url": "https://www.youtube.com/watch?v=JtuI4tom9vM",
     "title": null,
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-06T15:53:38Z"
+    "fetchedAt": "2026-12-06T22:39:31Z"
   },
   {
     "name": "CNN",
@@ -61,13 +61,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "e55nG50ws1U",
-    "url": "https://www.youtube.com/watch?v=e55nG50ws1U",
+    "videoId": "E99vEjAosWM",
+    "url": "https://www.youtube.com/watch?v=E99vEjAosWM",
     "title": null,
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-06T15:53:42Z"
+    "fetchedAt": "2026-12-06T22:39:35Z"
   },
   {
     "name": "Al Jazeera English",
@@ -75,13 +75,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "i5G_Nfa_ZqQ",
-    "url": "https://www.youtube.com/watch?v=i5G_Nfa_ZqQ",
+    "videoId": "gCNeDWCI0vo",
+    "url": "https://www.youtube.com/watch?v=gCNeDWCI0vo",
     "title": null,
     "thumbnail": null,
     "startedAt": null,
-    "viewers": null,
-    "fetchedAt": "2026-12-06T15:53:45Z"
+    "viewers": 5494,
+    "fetchedAt": "2026-12-06T22:39:39Z"
   },
   {
     "name": "DW News",
@@ -89,13 +89,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "csuZuoLocmI",
-    "url": "https://www.youtube.com/watch?v=csuZuoLocmI",
+    "videoId": "yYUcEFJM96Y",
+    "url": "https://www.youtube.com/watch?v=yYUcEFJM96Y",
     "title": null,
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-06T15:53:49Z"
+    "fetchedAt": "2026-12-06T22:39:43Z"
   },
   {
     "name": "Sky News",
@@ -103,13 +103,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "sBe6PZVTIWk",
-    "url": "https://www.youtube.com/watch?v=sBe6PZVTIWk",
-    "title": "Mornings with Ridge and Frost | Monday 7 December",
-    "thumbnail": "https://i.ytimg.com/vi/sBe6PZVTIWk/maxresdefault.jpg?v=6b15822f",
-    "startedAt": "2026-12-07T06:00:00+00:00",
+    "videoId": "G5N91SNBUJI",
+    "url": "https://www.youtube.com/watch?v=G5N91SNBUJI",
+    "title": "The Wrap with Gillian Joseph | Sunday 6 December",
+    "thumbnail": "https://i.ytimg.com/vi/G5N91SNBUJI/maxresdefault.jpg?v=6b157730",
+    "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-06T15:53:52Z"
+    "fetchedAt": "2026-12-06T22:39:47Z"
   },
   {
     "name": "France 24 English",
@@ -117,13 +117,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "G_i7fkakBdc",
-    "url": "https://www.youtube.com/watch?v=G_i7fkakBdc",
+    "videoId": "LsXmvGCUz0M",
+    "url": "https://www.youtube.com/watch?v=LsXmvGCUz0M",
     "title": null,
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-06T15:53:56Z"
+    "fetchedAt": "2026-12-06T22:39:50Z"
   },
   {
     "name": "Reuters",
@@ -131,13 +131,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "GggMuTg9RHU",
-    "url": "https://www.youtube.com/watch?v=GggMuTg9RHU",
+    "videoId": "SxElIoxiJrQ",
+    "url": "https://www.youtube.com/watch?v=SxElIoxiJrQ",
     "title": null,
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-06T15:54:00Z"
+    "fetchedAt": "2026-12-06T22:39:54Z"
   },
   {
     "name": "The New York Times",
@@ -151,7 +151,7 @@
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-06T15:54:03Z"
+    "fetchedAt": "2026-12-06T22:39:58Z"
   },
   {
     "name": "Al Jazeera Mubasher",
@@ -159,12 +159,12 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "CGIA6vOs2M8",
-    "url": "https://www.youtube.com/watch?v=CGIA6vOs2M8",
-    "title": "ترمب: وصلتني تقاريرعمّا حدث في مصر",
-    "thumbnail": "https://i.ytimg.com/vi/CGIA6vOs2M8/oardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLDFxtkFMTrE5WOK3771FdIeaRw2tQ",
+    "videoId": "ZdUl_72aPhQ",
+    "url": "https://www.youtube.com/watch?v=ZdUl_72aPhQ",
+    "title": null,
+    "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-06T15:54:08Z"
+    "fetchedAt": "2026-12-06T22:40:02Z"
   }
 ]
