@@ -777,22 +777,22 @@ http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8
 
 
 
-#EXTINF:-1  tvg-id="" tvg-logo="http://epg.one/img/6501.png" group-title="Live Events" ,DAZN 1 HD 
+#EXTINF:-1  tvg-id="" tvg-logo="http://epg.one/img/6501.png" group-title="Sports Mix" ,DAZN 1 HD 
 https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/dazn.m3u8
 
-#EXTINF:-1  tvg-id="" tvg-logo="http://epg.one/img/6502.png" group-title="Live Events",DAZN 2 HD 
+#EXTINF:-1  tvg-id="" tvg-logo="http://epg.one/img/6502.png" group-title="Sports Mix",DAZN 2 HD 
 https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/dazn2.m3u8
 
-#EXTINF:-1  tvg-id="" tvg-logo="http://epg.one/img/11418.png" group-title="Live Events",DAZN 3 HD 
+#EXTINF:-1  tvg-id="" tvg-logo="http://epg.one/img/11418.png" group-title="Sports Mix",DAZN 3 HD 
 https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/dazn3.m3u8
 
-#EXTINF:-1  tvg-id="" tvg-logo="http://epg.one/img/11419.png" group-title="Live Events" ,DAZN 4 HD 
+#EXTINF:-1  tvg-id="" tvg-logo="http://epg.one/img/11419.png" group-title="Sports Mix" ,DAZN 4 HD 
 https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/dazn4.m3u8
 
-#EXTINF:-1  tvg-id="" tvg-logo="http://epg.one/img/2919.png" group-title="Live Events",DAZN 5 FHD 
+#EXTINF:-1  tvg-id="" tvg-logo="http://epg.one/img/2919.png" group-title="Sports Mix",DAZN 5 FHD 
 https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/dazn5.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-logo="http://144.217.80.14/eventos/daznf1.png" group-title="Live Events", DAZN F1
+#EXTINF:-1 tvg-id="" tvg-logo="http://144.217.80.14/eventos/daznf1.png" group-title="Sports Mix", DAZN F1
 http://tutele.lat:8080/live/Robert1/Robert1/509874.m3u8
 
 
