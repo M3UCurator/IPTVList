@@ -1,10 +1,5 @@
-24.7.Dummy.us
-2889
-2890
-3560
 3663
 3664
-490e6a84-17e2-42bb-8725-66af0c067239
 5Gold.il@SD
 5Live.il@SD
 5Max.il@SD
@@ -37,7 +32,6 @@ CanalPlusSport5SK.sk@SD
 CanalPlusSport6SK.sk@SD
 CanalPlusSport7SK.sk@SD
 CanalPlusSport8SK.sk@SD
-CartoonCartoons.us@SD
 CBC.News.Network.HD.ca2
 CBS TV
 CBS.News.National.Stream.us2
@@ -48,26 +42,20 @@ CBSSportsGolazoNetwork.us@SD
 CNA.sg
 CNN.International.us2
 Comedy TV
-Court TV
 Court.TV.us2
+Create.us
 Crime360.us
 custom.bein.sports.1
 Disney.Junior.HD.us2
 Disney.XD.us2
 DW.English.[EU].ua
-espn.us
 ESPN.us@HD
 ESPN2.us@HD
-espnnews.us
-espnu.us
 Euronews.uk
 Eurosport1.fr@UK
 Eurosport2.fr@UK
 FIFAPlus.uk@English
 Fox.us
-foxsoccerplus.us
-foxsports1.us
-foxsports2.us
 FoxSportsNews.au
 foxwnyw.us
 FRANCE.24.HD.uk
@@ -79,7 +67,6 @@ geFast.br@SD
 Global.BC.ca2
 GolazoNetwork.us@SD
 GolfChannel.cz@SD
-GolfChannel.us@SD
 goltv.us
 Hallmark.Channel.HD.us2
 ITV1.HD.uk
@@ -110,7 +97,6 @@ NBCSportsNOW.us@SD
 nbcsportsphiladelphia.us
 NHKWorldJapan.jp
 Nickelodeon.HD.us2
-Paramount+.with.Showtime.HD.us2
 PBS.Kids.Stream.us2
 plex.tv.beIN.SPORTS.XTRA.plex
 plex.tv.Bounce.XL.plex
@@ -149,6 +135,7 @@ TVO.ca2
 TyCSports.ar@SD
 Unite8Sports1.in
 Unite8Sports2.in
+USA.Network.HD.us2
 WildEarth.za
 Wion.in
 WNBC-DT.us_locals1
