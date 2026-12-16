@@ -160,58 +160,61 @@ http://alphaxpanel.com:80/hclenander@gmail.com/aha7rkNaPm/276726
 http://tutele.lat:8080/live/Robert1/Robert1/20707.m3u8
 
 #EXTINF:-1 tvg-chno="" cuid="" tvg-id="CBS.Streaming.SD.East.feed.us2" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/cbs-logo-white-us.png?raw=true" group-title="US" , CBS TV 🇺🇸 (4.30.180.36)
+#EXTVLCOPT:http-referrer=https://tvnow.st/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#https://cache0.wonvt.st/live/0x8kufu0m609fs0hv3gqj/master.m3u8
 #EXTVLCOPT:network-caching=1000
-http://4.30.180.36:8420/cbs/index.m3u8?token=test
+https://cache0.wonvt.st/live/0x8kufu0m609fs0hv3gqj/master.m3u8
 
 #EXTINF:-1 group-title="TV" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10098_dark_360w_270h.png", CBS 🇺🇸 (4.30.180.36)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 #EXTVLCOPT:network-caching=1000
 http://4.30.180.36:8420/cbs/index.m3u8?token=test
 
 #EXTINF:-1 tvg-chno="" cuid="" tvg-id="CBS.Streaming.SD.East.feed.us2" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/cbs-logo-white-us.png?raw=true" group-title="US" , CBS TV 🇺🇸
 
 
-#EXTINF:-1 tvg-id=""  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcStG-CAhsvh1SDcuG_9-PBdlN6cw2tRhEPF8E6bq11rtS64Jalb" group-title="TV", CBS LA
+#EXTINF:-1 tvg-id=""  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcStG-CAhsvh1SDcuG_9-PBdlN6cw2tRhEPF8E6bq11rtS64Jalb" group-title="TV", CBS LA (tutele.lat)
 http://tutele.lat:8080/live/Robert1/Robert1/396905.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/JmTIRLF.png" group-title="US",Bravo 🇺🇸
+#EXTINF:-1 tvg-logo="https://i.imgur.com/JmTIRLF.png" group-title="US",Bravo 🇺🇸 (41.205.93.154)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=1000
 http://41.205.93.154/BRAVO/index.m3u8
 
-#EXTINF:-1 tvg-id=""  USA.Network.HD.us2" tvg-name="USA Network" tvg-logo="https://i.imgur.com/a7ZwpAe.png" group-title="US"  , USA Network 🇺🇸 (4.30.180.36)
+#EXTINF:-1 tvg-id=""  USA.Network.HD.us2" tvg-name="USA Network" tvg-logo="https://i.imgur.com/a7ZwpAe.png" group-title="US"  , USA Network 🇺🇸 (tutele.lat)
 #https://tvsen6.aynaott.com/usa/index.m3u8
 #EXTVLCOPT:network-caching=1000
 #http://4.30.180.36:8420/usa/index.m3u8?token=test
 #https://tvsen6.aynaott.com/usa/index.m3u8?e=1779178091&u=617d0e90-2bc6-4dc5-8897-f5638f8fd01a
 http://tutele.lat:8080/live/Robert1/Robert1/301196.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-logo="http://pirostv.lat:8080/images/c0c6a843b787e3af887c5e61f5a16d3f.png" group-title="TV", USA Network 🇺🇸
+#EXTINF:-1 tvg-id="" tvg-logo="http://pirostv.lat:8080/images/c0c6a843b787e3af887c5e61f5a16d3f.png" group-title="TV", USA Network 🇺🇸 (tutele.lat)
 http://tutele.lat:8080/live/Robert1/Robert1/4941.m3u8
 
-#EXTINF:-1 tvg-chno="" tvg-id="NBC.East.Stream.us2" tvg-name="" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/nbc-logo-2013-us.png?raw=true" group-title="US",  NBC 🇺🇸
+#EXTINF:-1 tvg-chno="" tvg-id="NBC.East.Stream.us2" tvg-name="" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/nbc-logo-2013-us.png?raw=true" group-title="US",  NBC 🇺🇸 (4.30.180.36)
 #https://xumo-drct-nbcnn-ir8ze.fast.nbcuni.com/live/master_3.m3u8
 http://4.30.180.36:8420/nbc/index.m3u8?token=test
 
-#EXTINF:-1 tvg-id=""  tvg-logo="https://1000marcas.net/wp-content/uploads/2020/03/NBC-Logo-1986.png" group-title="TV", NBC 🇺🇸
+#EXTINF:-1 tvg-id=""  tvg-logo="https://1000marcas.net/wp-content/uploads/2020/03/NBC-Logo-1986.png" group-title="TV", NBC 🇺🇸 (tutele.lat)
 http://tutele.lat:8080/live/Robert1/Robert1/37072.m3u8
 
-#EXTINF:-1 tvg-chno="" group-title="TV" tvg-id="" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/fox-us.png?raw=true", FOX LA 🇺🇸
+#EXTINF:-1 tvg-chno="" group-title="TV" tvg-id="" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/fox-us.png?raw=true", FOX LA 🇺🇸 (amagi)
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-fox11losangeleskttv-vizious/playlist.m3u8
-
-#EXTINF:-1 tvg-id="24.7.Dummy.us" tvg-logo="" group-title="News" tvg-logo="https://imgx.fubo.tv/station_logos/fox_c.png", FOX 5 🇺🇸  
+ 
+#EXTINF:-1 tvg-id="24.7.Dummy.us" tvg-logo="" group-title="News" tvg-logo="https://imgx.fubo.tv/station_logos/fox_c.png", FOX 5 🇺🇸 (cloudfront)
 https://aegis-cloudfront-1.tubi.video/36a435c5-f70a-411a-b237-e32738c486a8/index.m3u8
 
-#EXTINF:-1 tvg-id="foxwnyw.us"  tvg-logo="http://pirostv.lat:8080/images/LEIDO0TYILZMib3QdPsaSAFGN1q83WZ77m3-laKosmZjdaDnXhkk5Ksg-fTPxxZGA-E3KSei1gXNc_satVW_gnK1RbENg1-43RjN3fT_gis.jpg" group-title="TV", Fox NY
+#EXTINF:-1 tvg-id="foxwnyw.us"  tvg-logo="http://pirostv.lat:8080/images/LEIDO0TYILZMib3QdPsaSAFGN1q83WZ77m3-laKosmZjdaDnXhkk5Ksg-fTPxxZGA-E3KSei1gXNc_satVW_gnK1RbENg1-43RjN3fT_gis.jpg" group-title="TV", Fox NY (tutele.lat)
 http://tutele.lat:8080/live/Robert1/Robert1/20706.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/IdGNIoB.png" group-title="TV", Home.Made.Nation 🇺🇸
+#EXTINF:-1 tvg-logo="https://i.imgur.com/IdGNIoB.png" group-title="TV", Home.Made.Nation 🇺🇸 (wurl)
 https://3cfa9d89.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fTGl2ZWx5UGxhY2VfSExT/playlist.m3u8
 
-#EXTINF:-1 tvg-chno="" tvg-id="plex.tv.Ebony.TV.by.Lionsgate.plex" tvg-logo="https://provider-static.plex.tv/epg/cms/production/234d5377-ab07-41bf-acd6-34c17c1c051a/EbonyTV_Plex_Logo_Light_1500x1000.png" group-title="TV", Ebony TV by Lionsgate 🇺🇸 
+#EXTINF:-1 tvg-chno="" tvg-id="plex.tv.Ebony.TV.by.Lionsgate.plex" tvg-logo="https://provider-static.plex.tv/epg/cms/production/234d5377-ab07-41bf-acd6-34c17c1c051a/EbonyTV_Plex_Logo_Light_1500x1000.png" group-title="TV", Ebony TV by Lionsgate 🇺🇸  (cloudfront)
 https://aegis-cloudfront-1.tubi.video/a0ad4b53-ab3a-48dd-be12-bc7f533c372c/playlist.m3u8 
 
-#EXTINF:-1 tvg-chno="" tvg-id="plex.tv.BritBox.Mysteries.plex" tvg-name="BritBox Mysteries" tvg-logo="https://i.imgur.com/PJdzoLN.png" group-title="TV",BritBox Mysteries 🇺🇸 
+#EXTINF:-1 tvg-chno="" tvg-id="plex.tv.BritBox.Mysteries.plex" tvg-name="BritBox Mysteries" tvg-logo="https://i.imgur.com/PJdzoLN.png" group-title="TV",BritBox Mysteries 🇺🇸 (cloudfront)
 https://aegis-cloudfront-1.tubi.video/c95700f8-e51c-4a36-ad46-56f70fc9f1d9/playlist_1280x720.m3u8
 
 #EXTINF:-1 tvg-chno="" tvg-id="plex.tv.CW.Forever.plex" tvg-id="" tvg-name="" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US25000075Y_20250923T020547SQUARE.png" group-title="TV",CW Forever 🇺🇸
