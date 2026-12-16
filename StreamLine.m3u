@@ -619,7 +619,6 @@ http://37.49.224.5/stream/3/index.m3u8
 #EXTINF:-1 tvg-id="TNTSports4.uk@SD" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/tnt-sports-4-uk.png?raw=true" group-title="Sports Mix",TNT Sports 4 (37.49.224.5)
 http://37.49.224.5/stream/4/index.m3u8
 
-
 #EXTINF:-1 tvg-id="beIN.Sports.USA.HD.us2" tvg-logo="https://s3.aynaott.com/storage/04a56bc13c4c486ad4a4d82a1e00fd73" tvg-country="us" tvg-language="en" group-title="Sports Mix",beIN Sports USA (aynaott)
 https://tvsen6.aynaott.com/beinsports/index.m3u8
 
@@ -627,6 +626,8 @@ https://tvsen6.aynaott.com/beinsports/index.m3u8
 http://tutele.lat:8080/live/Robert1/Robert1/1227.m3u8
 
 #EXTINF:-1 tvg-logo="http://s3.i3ns.net/portal/picon/2021-05/72095cc224b3bf8c2b76b69f41363823.png" group-title="Sports Mix", beIN 1 ENG (edge01.cdn.omxx)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:network-caching=1000
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_en_hd/index.m3u8
 
 #EXTINF:-1 tvg-id="beINSports1Turk.tr@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/27/BeinSports1.svg/revision/latest?cb=20230910184457" group-title="Sports Mix",beIN Sports 1 Turk (yaskar661)
@@ -639,7 +640,6 @@ https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavo
 https://balance.footballii.ir/hls2/bein1.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/Vtk2cGI.png" group-title="Sports Mix", beIN Sports 1 (27.124.71.27)
-#EXTVLCOPT:http-referrer=https://balance.footballii.ir/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://27.124.71.27/beIN_Sports_1/index.m3u8
 
@@ -652,8 +652,6 @@ http://27.124.71.27/beIN_Sports_3/index.m3u8
 
 #EXTINF:-1 tvg-id="beINSports3.qa" tvg-logo="https://i.imgur.com/UYSMao3.png" group-title="Sports Mix",beIN Sports 3 (foxbleu-cdn)
 http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/89342.ts
-
-
 
 #EXTINF:-1 tvg-id=""  tvg-logo="https://logodownload.org/wp-content/uploads/2021/05/cbs-sports-logo-0.png" group-title="Sports Mix",US | CBS Sports
 http://tutele.lat:8080/live/Robert1/Robert1/489775.m3u8
@@ -771,8 +769,6 @@ http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
 #EXTINF:-1 group-title="Sports Mix" tvg-logo="https://i.imgur.com/HiBrysh.png",ESPNU HD (85.237.89.160)
 http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8
 
-
-
 #EXTINF:-1  tvg-id="" tvg-logo="http://epg.one/img/6501.png" group-title="Sports Mix" ,DAZN 1 HD (jrpahe-de)
 https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/dazn.m3u8
 
@@ -841,7 +837,6 @@ https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/astro4.m3u8
 #EXTINF:-1 group-title="Sports Mix" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/4e/Astro_Premier_%282D%29.png/revision/latest?cb=20240923165535",Astro Premier Leagua HD 2 (jrpahe-de)
 https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/astro5.m3u8
 
-
 #EXTINF:-1 tvg-id="CanalPlusSport.fr@SD" tvg-logo="https://i.imgur.com/EOXnU15.png" group-title="Sports Mix",Canal+ Sport (streambox)
 http://tv.streambox.fr/live/testlivestream/testlivestream/31.m3u8
 
@@ -899,5 +894,5 @@ http://85.117.61.84/setanta2/index.m3u8
 #EXTINF:-1 tvg-name="Setanta Sports 1 Eurasia" group-title="Sports Mix" tvg-logo="https://i.imgur.com/zlJK7ca.png",Setanta Sports 1  🇺🇦
 http://stream.mcquack.net/234/index.m3u8
 
-#EXTINF:-1 tvg-name="Setanta Sports 2 Eurasia" group-title="Sports Mix" tvg-logo="https://i.imgur.com/ouHunnK.png",Setanta Sports 2  🇺🇦
+#EXTINF:-1 tvg-name="Setanta Sports 2 Eurasia" group-title="Sports Mix" tvg-logo="https://i.imgur.com/ouHunnK.png",Setanta Sports 2  🇺🇦 (mcquack)
 http://stream.mcquack.net/235/index.m3u8
