@@ -270,7 +270,7 @@ https://aegis-cloudfront-1.tubi.video/0ecc85a2-5e1b-482a-9c69-3eaaee160f2e/index
 #EXTINF:-1 tvg-logo="https://i.imgur.com/HcL4a8z.png" group-title="World TV",Recipe.TV (klowdtv)
 https://a-cdn.klowdtv.com/live2/recipetv_720p/playlist.m3u8
 
-#EXTINF:-1 tvg-id="TheJamieOliverChannel.us" tvg-logo="https://raw.githubusercontent.com/najat-l/iptv/refs/heads/main/images/TheJamieOliverChannel.us.png" group-title="Cooking",The Jamie Oliver Channel 🇺🇸 (cloudfront)
+#EXTINF:-1 tvg-id="TheJamieOliverChannel.us" tvg-logo="https://raw.githubusercontent.com/najat-l/iptv/refs/heads/main/images/TheJamieOliverChannel.us.png" group-title="World TV",The Jamie Oliver Channel 🇺🇸 (cloudfront)
 https://d3i68hpvh19xjd.cloudfront.net/JamieOliver_GB.m3u8
 
 #EXTINF:-1 tvg-id="plex.tv.Spark.TV.Light.&amp;.Love.plex" tvg-logo="https://i.imgur.com/gDwP0b8.png" group-title="World TV",Spark TV 🇺🇸 (wurl)
@@ -374,7 +374,7 @@ https://2-fss-1.streamhoster.com/pl_122/206858-4405346-1/playlist.m3u8
 #EXTINF:-1 tvg-id="Roar.us@WTVF" tvg-logo="https://iili.io/FxYNwOB.md.png" group-title="World TV",Roar WTVF 🇺🇸 (amagi)
 https://amg01438-amg01438c25-vizio-us-10911.playouts.now.amagi.tv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="United States - General",CBS 3 Charlotte NC WBTV 64.1 🇺🇸 (cloudfront)
+#EXTINF:-1 tvg-id="" group-title="World TV",CBS 3 Charlotte NC WBTV 64.1 🇺🇸 (cloudfront)
 https://d2ugl2g2gz1giy.cloudfront.net/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/UDpDJ7v.png" group-title="World TV",YTA TV 🇺🇸 (getpublica)
@@ -454,7 +454,7 @@ https://lotus.stingray.com/manifest/ose-133ads-montreal/samsungtvplus/master.m3u
 #EXTINF:-1 tvg-logo="https://i.imgur.com/nyLrIPP.png" group-title="Music",Video Mix TV 🇺🇸 (streamhoster)
 https://2-fss-2.streamhoster.com/pl_118/206436-3189488-1/playlist.m3u8
 
-#EXTINF:-1 tvg-id="ReloadPlay.gr@SD" tvg-logo="https://i.imgur.com/TZUsA2W.jpg" group-title="Undefined",Reload Play 🇬🇷 (onair-radio)
+#EXTINF:-1 tvg-id="ReloadPlay.gr@SD" tvg-logo="https://i.imgur.com/TZUsA2W.jpg" group-title="Music",Reload Play 🇬🇷 (onair-radio)
 http://web.onair-radio.eu:1935/video/video/playlist.m3u8
 
 
