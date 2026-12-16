@@ -488,7 +488,7 @@ https://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil:BEKPRIMEeast.smil/pla
 https://1a3566cb46914c5499fbc86fbc4ac87e.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-932-WORBUKENFAST-WHALETVPLUS/932/whaletvplus/hls/master/playlist.m3u8
 #https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
 
-#EXTINF:-1 tvg-id="FoxSportsNews.au" group-title="Sports" tvg-country="AU",Fox Sports News 
+#EXTINF:-1 tvg-id="FoxSportsNews.au" group-title="Sports Mix" tvg-country="AU",Fox Sports News 
 https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live_1080p.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/EzNf2Yx.png" group-title="Fast|Sports", NBC Sports 🇺🇸
@@ -576,95 +576,84 @@ https://amg00716-globo-amg00716c1-tcl-br-9495.playouts.now.amagi.tv/playlist.m3u
 https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
 
 
-#EXTINF:-1 tvg-chno="" tvg-id=""  tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/live_a_sports.webp" group-title="Sports", A Sports
+#EXTINF:-1 tvg-chno="" tvg-id=""  tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/live_a_sports.webp" group-title="Sports Mix", A Sports
 https://playztv-apps.pages.dev/a-sports/index.m3u8
 
-#EXTINF:-1 tvg-chno="" tvg-id="" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/live_a_sports.webp" group-title="Sports" , A Sports
+#EXTINF:-1 tvg-chno="" tvg-id="" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/live_a_sports.webp" group-title="Sports Mix" , A Sports
 https://tvsen6.aynaott.com/zv68oqPDu7MZZwmHhRxt/index.m3u8?e=1784102512&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=968935df4fd0678de5d7fe392c0610d9
 
-#EXTINF:-1 tvg-chno="" group-title="Sports" tvg-id="" tvg-name="" tvg-logo="https://ottking.top/app/uploads/tv_image/willow-hd-tv.png", Willow TV
+#EXTINF:-1 tvg-chno="" group-title="Sports Mix" tvg-id="" tvg-name="" tvg-logo="https://ottking.top/app/uploads/tv_image/willow-hd-tv.png", Willow TV
 https://tvsen5.aynaott.com/willowhd/index.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-logo="https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/Willow_Sports_dark_Background_1500_1000_color.png" group-title="Sports",Willow 2
+#EXTINF:-1 tvg-id="" tvg-logo="https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/Willow_Sports_dark_Background_1500_1000_color.png" group-title="Sports Mix",Willow 2
 #http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/23943.ts
 http://ax0x2jeb.vexiumis.top/iptv/275EP3V8V4MZHG8KQGLFDPSK/31131/index.m3u8
 
-#EXTINF:-1  tvg-chno=""  tvg-id="SkySp.PL.HD.uk" tvg-logo="https://images.open-epg.com/x467.png"  group-title="Sports", SS Premier League
+#EXTINF:-1  tvg-chno=""  tvg-id="SkySp.PL.HD.uk" tvg-logo="https://images.open-epg.com/x467.png"  group-title="Sports Mix", SS Premier League
 https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=ZnYpgcBhGzCP5L-g20_r5Q&e=2070148393&scheme=https
 #http://stream.bottledesk.net/p/AAxBRQEBc2c/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1605131756310614017/05qwHae-_400x400.jpg", group-title="Sports",SKYSPORTS PREMIER LEAGUE
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1605131756310614017/05qwHae-_400x400.jpg", group-title="Sports Mix",SKYSPORTS PREMIER LEAGUE
 http://tv.cloudcdn.me:80/live.ts?channelId=286&uid=19260&deviceSn=32DA037ED9210&deviceMac=00:1A:79:F2:0F:96
 
-#EXTINF:-1 tvg-name="SkySp.Cricket.uk" tvg-logo="https://i.postimg.cc/3Rz4bwGz/images-(1).jpg" group-title="Sports",SS Cricket
+#EXTINF:-1 tvg-name="SkySp.Cricket.uk" tvg-logo="https://i.postimg.cc/3Rz4bwGz/images-(1).jpg" group-title="Sports Mix",SS Cricket
 #https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/SkySCric.m3u8
 https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https
 
-#EXTINF:-1 group-title="Sports" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/4b/Sky_Sports_Cricket_2020_DOG.png/revision/latest?cb=20210407130931",SKYSPORTS CRICKET
+#EXTINF:-1 group-title="Sports Mix" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/4b/Sky_Sports_Cricket_2020_DOG.png/revision/latest?cb=20210407130931",SKYSPORTS CRICKET
 http://tv.cloudcdn.me:80/live.ts?channelId=281&uid=19260&deviceSn=32DA037ED9210&deviceMac=00:1A:79:F2:0F:96
 
-#EXTINF:-1 group-title="Sports" tvg-id="2889" tvg-logo="http://epg.one/img/2889.png" tvg-rec="3",TNT Sports 1 
+#EXTINF:-1 group-title="Sports Mix" tvg-id="2889" tvg-logo="http://epg.one/img/2889.png" tvg-rec="3",TNT Sports 1 
 https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/tntsport1.m3u8
 
-#EXTINF:-1 group-title="Sports" tvg-id="2890" tvg-logo="http://epg.one/img/2890.png" tvg-rec="3",TNT Sports 2 
+#EXTINF:-1 group-title="Sports Mix" tvg-id="2890" tvg-logo="http://epg.one/img/2890.png" tvg-rec="3",TNT Sports 2 
 
-#EXTINF:-1 group-title="Sports" tvg-id="3560" tvg-logo="http://epg.one/img/3560.png" tvg-rec="3",TNT Sports 3 
+#EXTINF:-1 group-title="Sports Mix" tvg-id="3560" tvg-logo="http://epg.one/img/3560.png" tvg-rec="3",TNT Sports 3 
 https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/tntsport3.m3u8
 
-#EXTINF:-1 group-title="Sports" tvg-id="3560" tvg-logo="http://epg.one/img/3560.png" tvg-rec="3",TNT Sports 4 
+#EXTINF:-1 group-title="Sports Mix" tvg-id="3560" tvg-logo="http://epg.one/img/3560.png" tvg-rec="3",TNT Sports 4 
 https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/tntsport4.m3u8
 
-#EXTINF:-1 tvg-id="TNTSports1.uk@SD" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/tnt-sports-1-uk.png?raw=true" group-title="Sports",TNT Sports 1
+#EXTINF:-1 tvg-id="TNTSports1.uk@SD" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/tnt-sports-1-uk.png?raw=true" group-title="Sports Mix",TNT Sports 1
 http://37.49.224.5/stream/1/index.m3u8
 
-#EXTINF:-1 tvg-id="TNTSports2.uk@SD" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/tnt-sports-2-uk.png?raw=true" group-title="Sports",TNT Sports 2
+#EXTINF:-1 tvg-id="TNTSports2.uk@SD" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/tnt-sports-2-uk.png?raw=true" group-title="Sports Mix",TNT Sports 2
 http://37.49.224.5/stream/2/index.m3u8
 
-#EXTINF:-1 tvg-id="TNTSports3.uk@SD" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/tnt-sports-3-uk.png?raw=true" group-title="Sports",TNT Sports 3
+#EXTINF:-1 tvg-id="TNTSports3.uk@SD" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/tnt-sports-3-uk.png?raw=true" group-title="Sports Mix",TNT Sports 3
 http://37.49.224.5/stream/3/index.m3u8
 
-#EXTINF:-1 tvg-id="TNTSports4.uk@SD" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/tnt-sports-4-uk.png?raw=true" group-title="Sports",TNT Sports 4
+#EXTINF:-1 tvg-id="TNTSports4.uk@SD" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/tnt-sports-4-uk.png?raw=true" group-title="Sports Mix",TNT Sports 4
 http://37.49.224.5/stream/4/index.m3u8
 
-#EXTINF:-1 tvg-chno="" group-title="Sports" tvg-id="",SKY Sports Premier HD
-#EXTVLCOPT:network-caching=1000
-http://m3u.tvcluboficial.com/free/oct/oct/811.m3u8
 
-#EXTINF:-1 tvg-chno="" group-title="Sports" tvg-id="",Sky Sports Bundesliga
-#EXTVLCOPT:network-caching=1000
-http://m3u.tvcluboficial.com/free/oct/oct/1124.m3u8
-
-#EXTINF:-1 tvg-chno="" group-title="Sports" tvg-id="",Sky Sports LaLiga
-#EXTVLCOPT:network-caching=1000
-http://m3u.tvcluboficial.com/free/oct/oct/1079.m3u8
-
-#EXTINF:-1 tvg-id="beIN.Sports.USA.HD.us2" tvg-logo="https://s3.aynaott.com/storage/04a56bc13c4c486ad4a4d82a1e00fd73" tvg-country="us" tvg-language="en" group-title="Sports",beIN Sports USA (576p)
+#EXTINF:-1 tvg-id="beIN.Sports.USA.HD.us2" tvg-logo="https://s3.aynaott.com/storage/04a56bc13c4c486ad4a4d82a1e00fd73" tvg-country="us" tvg-language="en" group-title="Sports Mix",beIN Sports USA (576p)
 https://tvsen6.aynaott.com/beinsports/index.m3u8
 
-#EXTINF:-1 tvg-id="beinsports.us" tvg-logo="https://d1yjjnpx0p53s8.cloudfront.net/styles/logo-thumbnail/s3/032015/bein_sport_0.png?itok=bInPGhZh" group-title="Sports", Bein Sports USA
+#EXTINF:-1 tvg-id="beinsports.us" tvg-logo="https://d1yjjnpx0p53s8.cloudfront.net/styles/logo-thumbnail/s3/032015/bein_sport_0.png?itok=bInPGhZh" group-title="Sports Mix", Bein Sports USA
 http://tutele.lat:8080/live/Robert1/Robert1/1227.m3u8
 
-#EXTINF:-1 tvg-id="custom.bein.sports.1" tvg-logo="https://i.imgur.com/Vtk2cGI.png" group-title="Sports", beIN Sports 1
+#EXTINF:-1 tvg-id="custom.bein.sports.1" tvg-logo="https://i.imgur.com/Vtk2cGI.png" group-title="Sports Mix", beIN Sports 1
 #EXTVLCOPT:http-referrer=https://balance.footballii.ir/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 #http://27.124.71.27/beIN_Sports_1/index.m3u8
 https://balance.footballii.ir/hls2/bein1.m3u8
 
-#EXTINF:-1 tvg-id="490e6a84-17e2-42bb-8725-66af0c067239" tvg-logo="https://i.imgur.com/vUJZSvs.png" group-title="Sports", beIN Sports 2
+#EXTINF:-1 tvg-id="490e6a84-17e2-42bb-8725-66af0c067239" tvg-logo="https://i.imgur.com/vUJZSvs.png" group-title="Sports Mix", beIN Sports 2
 http://27.124.71.27/beIN_Sports_2/index.m3u8
 
-#EXTINF:-1 tvg-id="beINSports3.qa" tvg-logo="https://i.imgur.com/UYSMao3.png" group-title="Sports",beIN Sports 3
+#EXTINF:-1 tvg-id="beINSports3.qa" tvg-logo="https://i.imgur.com/UYSMao3.png" group-title="Sports Mix",beIN Sports 3
 http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/89342.ts
 
-#EXTINF:-1 tvg-chno="" group-title="Sports" tvg-id="", beIN SPORTS 6
+#EXTINF:-1 tvg-chno="" group-title="Sports Mix" tvg-id="", beIN SPORTS 6
 #EXTVLCOPT:network-caching=1000
 https://m3u.tvcluboficial.com/free/oct/oct/90.m3u8
 
-#EXTINF:-1 tvg-chno="" group-title="Sports" tvg-id="", beIN SPORTS 6
+#EXTINF:-1 tvg-chno="" group-title="Sports Mix" tvg-id="", beIN SPORTS 6
 #EXTVLCOPT:network-caching=1000
 https://m3u.tvcluboficial.com/free/oct/oct/91.m3u8
 
-#EXTINF:-1 tvg-id="beINSports1Turk.tr@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/27/BeinSports1.svg/revision/latest?cb=20230910184457" group-title="Sports",beIN Sports 1 Turk (1080p)
+#EXTINF:-1 tvg-id="beINSports1Turk.tr@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/27/BeinSports1.svg/revision/latest?cb=20230910184457" group-title="Sports Mix",beIN Sports 1 Turk (1080p)
 https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F300113394ceebba66c8ad
 
 #EXTINF:-1 tvg-chno="" tvg-id="CBS.Sports.Network.HD.us2" tvg-name="CBS Sports Network" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s16365_dark_360w_270h.png" group-title="Fast|Sports",CBS Sports Network
@@ -673,7 +662,7 @@ https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavo
 https://cache0.wonvt.st/live/1ht5wwv045ffdr1yt1h5m/master.m3u8
 
 
-#EXTINF:-1 tvg-id=""  tvg-logo="https://logodownload.org/wp-content/uploads/2021/05/cbs-sports-logo-0.png" group-title="Sports",US | CBS Sports
+#EXTINF:-1 tvg-id=""  tvg-logo="https://logodownload.org/wp-content/uploads/2021/05/cbs-sports-logo-0.png" group-title="Sports Mix",US | CBS Sports
 http://tutele.lat:8080/live/Robert1/Robert1/489775.m3u8
 
 #EXTINF:-1 tvg-chno="" tvg-id="NBC.Sports.Bay.Area.HD.us2" tvg-name="NBC Sports Bay Area" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s63138_dark_360w_270h.png" group-title="TV",NBC Sports Bay Area
@@ -694,96 +683,96 @@ https://cache0.wonvt.st/live/0iexaqu0xs8ukv01awmpa/master.m3u8
 #EXTINF:-1 tvg-chno="" tvg-id="NBC.Sports.Philadelphia.HD.us2" tvg-name="NBC Sports Philadelphia" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s32571_dark_360w_270h.png" group-title="TV",NBC Sports Philadelphia
 http://85.237.89.160:9590/usa-s/NBC-HD/index.m3u8
 
-#EXTINF:-1 tvg-id="nbcsportsphiladelphia.us"  tvg-logo="http://pirostv.lat:8080/images/473185f11ac63f47f1be4f0734945868.jpg" group-title="Sports",US | NBC Sports Philadelphia
+#EXTINF:-1 tvg-id="nbcsportsphiladelphia.us"  tvg-logo="http://pirostv.lat:8080/images/473185f11ac63f47f1be4f0734945868.jpg" group-title="Sports Mix",US | NBC Sports Philadelphia
 http://tutele.lat:8080/live/Robert1/Robert1/232373.m3u8
 
-#EXTINF:-1 tvg-id="nbcsportscalifornia.us"  tvg-logo="http://pirostv.lat:8080/images/LEIDO0TYILZMib3QdPsaSAFGN1q83WZ77m3-laKosmZ9m_mnu6DC3YIdE_j9BFecMlMVKaBulWH_HTL4p5U5pR0Pq5ZlREGDByJcpqhdEDI.jpg" group-title="Sports"",US | NBC Sports California
+#EXTINF:-1 tvg-id="nbcsportscalifornia.us"  tvg-logo="http://pirostv.lat:8080/images/LEIDO0TYILZMib3QdPsaSAFGN1q83WZ77m3-laKosmZ9m_mnu6DC3YIdE_j9BFecMlMVKaBulWH_HTL4p5U5pR0Pq5ZlREGDByJcpqhdEDI.jpg" group-title="Sports Mix"",US | NBC Sports California
 http://tutele.lat:8080/live/Robert1/Robert1/232370.m3u8
 
-#EXTINF:-1 tvg-id="nbcsportsboston.us"  tvg-logo="http://pirostv.lat:8080/images/LEIDO0TYILZMib3QdPsaSFbiaIDatwRiEYgBK07TGBgyip0J5fcRsxIyJ-TJ_zS70_3nwC4cLFixRzexZHu2WhJyo08_vwPKSn24ouQuDeg.jpg" group-title="Sports",US | NBC Sports Boston
+#EXTINF:-1 tvg-id="nbcsportsboston.us"  tvg-logo="http://pirostv.lat:8080/images/LEIDO0TYILZMib3QdPsaSFbiaIDatwRiEYgBK07TGBgyip0J5fcRsxIyJ-TJ_zS70_3nwC4cLFixRzexZHu2WhJyo08_vwPKSn24ouQuDeg.jpg" group-title="Sports Mix",US | NBC Sports Boston
 http://tutele.lat:8080/live/Robert1/Robert1/232369.m3u8
 
-#EXTINF:-1 tvg-id="Eurosport1.fr@UK" tvg-logo="https://i.imgur.com/olQJgm7.png" group-title="Sports",Eurosport 1 UK (720p)
+#EXTINF:-1 tvg-id="Eurosport1.fr@UK" tvg-logo="https://i.imgur.com/olQJgm7.png" group-title="Sports Mix",Eurosport 1 UK (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_en/live.livx/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Eurosport2.fr@UK" tvg-logo="https://i.imgur.com/f56dHgR.png" group-title="Sports",Eurosport 2 UK
+#EXTINF:-1 tvg-id="Eurosport2.fr@UK" tvg-logo="https://i.imgur.com/f56dHgR.png" group-title="Sports Mix",Eurosport 2 UK
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_en/live.livx/playlist.m3u8
 
-#EXTINF:-1 tvg-id="5Sport.il@SD" tvg-logo="https://i.imgur.com/dRVsB89.png" group-title="Sports",5Sport
+#EXTINF:-1 tvg-id="5Sport.il@SD" tvg-logo="https://i.imgur.com/dRVsB89.png" group-title="Sports Mix",5Sport
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8
 
-#EXTINF:-1 tvg-id="5Plus.il@SD" tvg-logo="https://i.imgur.com/L3RA9Lv.png" group-title="Sports",5Plus
+#EXTINF:-1 tvg-id="5Plus.il@SD" tvg-logo="https://i.imgur.com/L3RA9Lv.png" group-title="Sports Mix",5Plus
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_plus/live.livx/playlist.m3u8
 
-#EXTINF:-1 tvg-id="5Max.il@SD" tvg-logo="https://i.postimg.cc/XNmh01pH/5sport-max-il.png" group-title="Sports",5Max
+#EXTINF:-1 tvg-id="5Max.il@SD" tvg-logo="https://i.postimg.cc/XNmh01pH/5sport-max-il.png" group-title="Sports Mix",5Max
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_max/live.livx/playlist.m3u8
 
-#EXTINF:-1 tvg-id="5Gold.il@SD" tvg-logo="https://i.imgur.com/zFLRfXh.png" group-title="Sports",5Gold
+#EXTINF:-1 tvg-id="5Gold.il@SD" tvg-logo="https://i.imgur.com/zFLRfXh.png" group-title="Sports Mix",5Gold
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_gold/live.livx/playlist.m3u8
 
-#EXTINF:-1 tvg-id="5Live.il@SD" tvg-logo="https://i.imgur.com/0yr3yvd.png" group-title="Sports",5Live
+#EXTINF:-1 tvg-id="5Live.il@SD" tvg-logo="https://i.imgur.com/0yr3yvd.png" group-title="Sports Mix",5Live
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_live/live.livx/playlist.m3u8
 
-#EXTINF:-1 tvg-id="GolfChannel.cz@SD" tvg-logo="https://www.sms.cz/kategorie/televize/bmp/loga/velka/golfchannel.png" group-title="Sports",Golf Channel (Czech Republic)
+#EXTINF:-1 tvg-id="GolfChannel.cz@SD" tvg-logo="https://www.sms.cz/kategorie/televize/bmp/loga/velka/golfchannel.png" group-title="Sports Mix",Golf Channel (Czech Republic)
 https://dash4.antik.sk/live/test_golf_channel/playlist.m3u8
 
-#EXTINF:-1 tvg-id="GolfChannel.us@SD" tvg-logo="https://i.imgur.com/Lgux6Ik.png" group-title="Sports",Golf Channel (United States) (576p)
+#EXTINF:-1 tvg-id="GolfChannel.us@SD" tvg-logo="https://i.imgur.com/Lgux6Ik.png" group-title="Sports Mix",Golf Channel (United States) (576p)
 https://tvsen6.aynaott.com/golfchannel/index.m3u8
 
-#EXTINF:-1 tvg-id="goltv.us" tvg-logo="http://pirostv.lat:8080/images/LEIDO0TYILZMib3QdPsaSAFGN1q83WZ77m3-laKosmYJVXtFT-IXo8u0H80olsL7Re75GGMMLiMnABjPddacY4a8hIGdtJtzeqB28AWW4xA.jpg" group-title="Sports",GOLF TV ENG
+#EXTINF:-1 tvg-id="goltv.us" tvg-logo="http://pirostv.lat:8080/images/LEIDO0TYILZMib3QdPsaSAFGN1q83WZ77m3-laKosmYJVXtFT-IXo8u0H80olsL7Re75GGMMLiMnABjPddacY4a8hIGdtJtzeqB28AWW4xA.jpg" group-title="Sports Mix",GOLF TV ENG
 http://tutele.lat:8080/live/Robert1/Robert1/1299.m3u8
 
 
-#EXTINF:-1 tvg-id="foxsports1.us" tvg-logo="http://pirostv.lat:8080/images/LEIDO0TYILZMib3QdPsaSAFGN1q83WZ77m3-laKosmb26Vc8Nl_2Dsh66tnViZqAH2i2LDDpXTbOEnmw19gktFLlIgaH9n6jyOk9Ap47crE.png" group-title="Sports", Fox Sports 1
+#EXTINF:-1 tvg-id="foxsports1.us" tvg-logo="http://pirostv.lat:8080/images/LEIDO0TYILZMib3QdPsaSAFGN1q83WZ77m3-laKosmb26Vc8Nl_2Dsh66tnViZqAH2i2LDDpXTbOEnmw19gktFLlIgaH9n6jyOk9Ap47crE.png" group-title="Sports Mix", Fox Sports 1
 http://tutele.lat:8080/live/Robert1/Robert1/1274.m3u8
 
-#EXTINF:-1 tvg-id="foxsports2.us"  tvg-logo="http://pirostv.lat:8080/images/LEIDO0TYILZMib3QdPsaSAFGN1q83WZ77m3-laKosmbbir_6q1Es8kdf5HwreoV3tTTik_dmmPh_IKIAwr7VCjlXJ3pvtMR-_Ks-7aiJyhY.png" group-title="Sports", Fox Sports 2
+#EXTINF:-1 tvg-id="foxsports2.us"  tvg-logo="http://pirostv.lat:8080/images/LEIDO0TYILZMib3QdPsaSAFGN1q83WZ77m3-laKosmbbir_6q1Es8kdf5HwreoV3tTTik_dmmPh_IKIAwr7VCjlXJ3pvtMR-_Ks-7aiJyhY.png" group-title="Sports Mix", Fox Sports 2
 http://tutele.lat:8080/live/Robert1/Robert1/1275.m3u8
 
-#EXTINF:-1 tvg-id="foxsoccerplus.us"  tvg-logo="http://pirostv.lat:8080/images/LEIDO0TYILZMib3QdPsaSAFGN1q83WZ77m3-laKosmY6O9cgu30pMlxEaws_Puc0_T3tPkpApfkU58AwaGgPBfj7RujuxdMwjrC2qbvaWlI.png" group-title="Sports", Fox Soccer Plus
+#EXTINF:-1 tvg-id="foxsoccerplus.us"  tvg-logo="http://pirostv.lat:8080/images/LEIDO0TYILZMib3QdPsaSAFGN1q83WZ77m3-laKosmY6O9cgu30pMlxEaws_Puc0_T3tPkpApfkU58AwaGgPBfj7RujuxdMwjrC2qbvaWlI.png" group-title="Sports Mix", Fox Soccer Plus
 http://tutele.lat:8080/live/Robert1/Robert1/1276.m3u8
 
-#EXTINF:-1 tvg-chno="" group-title="Sports" tvg-id="", FS 1
+#EXTINF:-1 tvg-chno="" group-title="Sports Mix" tvg-id="", FS 1
 http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
 
-#EXTINF:-1 tvg-chno="" group-title="Sports" tvg-id="", FS 2
+#EXTINF:-1 tvg-chno="" group-title="Sports Mix" tvg-id="", FS 2
 https://tvsen7.aynascope.net/foxsports2/index.m3u8
 
-#EXTINF:-1 tvg-id="espn.us"  tvg-logo="http://pirostv.lat:8080/images/LEIDO0TYILZMib3QdPsaSAFGN1q83WZ77m3-laKosmYG8HdlDKetOcUxcxEWlQqMWMg_VdSQjvGev2CDMrWL3vwSL7_FkSvCr9PyA_GNDQ4.png" group-title="Sports",US | ESPN
+#EXTINF:-1 tvg-id="espn.us"  tvg-logo="http://pirostv.lat:8080/images/LEIDO0TYILZMib3QdPsaSAFGN1q83WZ77m3-laKosmYG8HdlDKetOcUxcxEWlQqMWMg_VdSQjvGev2CDMrWL3vwSL7_FkSvCr9PyA_GNDQ4.png" group-title="Sports Mix",US | ESPN
 http://tutele.lat:8080/live/Robert1/Robert1/1269.m3u8
 
-#EXTINF:-1 tvg-id=""  tvg-logo="http://pirostv.lat:8080/images/LEIDO0TYILZMib3QdPsaSAFGN1q83WZ77m3-laKosmblUl31PD0asWOrbArp3kK5Gf2WAw-dnPWSA6bW587i_O56sjGnCqjI9e3R0QnG8iE.png" group-title="Sports",US | ESPN 2
+#EXTINF:-1 tvg-id=""  tvg-logo="http://pirostv.lat:8080/images/LEIDO0TYILZMib3QdPsaSAFGN1q83WZ77m3-laKosmblUl31PD0asWOrbArp3kK5Gf2WAw-dnPWSA6bW587i_O56sjGnCqjI9e3R0QnG8iE.png" group-title="Sports Mix",US | ESPN 2
 http://tutele.lat:8080/live/Robert1/Robert1/266771.m3u8
 
-#EXTINF:-1 tvg-id="espnu.us"  tvg-logo="http://pirostv.lat:8080/images/LEIDO0TYILZMib3QdPsaSAFGN1q83WZ77m3-laKosmY7SZJKmhPf_UTYQIu7K-RXSVQLlfEEd-tFEJ0HYHILavU_Dgh168O_wbL1JKNcqi0.png" group-title="Sports",US | ESPN U
+#EXTINF:-1 tvg-id="espnu.us"  tvg-logo="http://pirostv.lat:8080/images/LEIDO0TYILZMib3QdPsaSAFGN1q83WZ77m3-laKosmY7SZJKmhPf_UTYQIu7K-RXSVQLlfEEd-tFEJ0HYHILavU_Dgh168O_wbL1JKNcqi0.png" group-title="Sports Mix",US | ESPN U
 http://tutele.lat:8080/live/Robert1/Robert1/1271.m3u8
 
-#EXTINF:-1 tvg-id="espnnews.us" tvg-logo="http://pirostv.lat:8080/images/LEIDO0TYILZMib3QdPsaSFbiaIDatwRiEYgBK07TGBhn5xUZ7Op9I-F9GXteT6xeA4nv1Vf4KMmDtJk0U7K6FriReohFsliYPzNoL0sI0Jo.png" group-title="Sports",US | ESPN News
+#EXTINF:-1 tvg-id="espnnews.us" tvg-logo="http://pirostv.lat:8080/images/LEIDO0TYILZMib3QdPsaSFbiaIDatwRiEYgBK07TGBhn5xUZ7Op9I-F9GXteT6xeA4nv1Vf4KMmDtJk0U7K6FriReohFsliYPzNoL0sI0Jo.png" group-title="Sports Mix",US | ESPN News
 http://tutele.lat:8080/live/Robert1/Robert1/1270.m3u8
 
 
-#EXTINF:-1 tvg-chno="" group-title="Sports" tvg-id="", ESPN
+#EXTINF:-1 tvg-chno="" group-title="Sports Mix" tvg-id="", ESPN
 http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
 
-#EXTINF:-1 tvg-chno="" group-title="Sports" tvg-id="", ESPN 2
+#EXTINF:-1 tvg-chno="" group-title="Sports Mix" tvg-id="", ESPN 2
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://pixvid.org/images/2025/01/25/espn-logo-1024.png" group-title="Sports", ESPN
+#EXTINF:-1 tvg-logo="https://pixvid.org/images/2025/01/25/espn-logo-1024.png" group-title="Sports Mix", ESPN
 https://tvsen5.aynaott.com/espn/index.m3u8?e=1784102528&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=d701f3665e12964090ddd656a9a89c29
 
-#EXTINF:-1 tvg-logo="https://pixvid.org/images/2025/01/25/espn-logo-1024.png" group-title="Sports", ESPN [Alt]
+#EXTINF:-1 tvg-logo="https://pixvid.org/images/2025/01/25/espn-logo-1024.png" group-title="Sports Mix", ESPN [Alt]
 https://tvsen5.aynaott.com/espn/index.m3u8?e=1784102653&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=fbc560646ea38d9fce118fcd264926c5
 
-#EXTINF:-1 tvg-id="ESPN2.us@HD" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="Sports", ESPN 2 (United States) HD (720p)
+#EXTINF:-1 tvg-id="ESPN2.us@HD" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="Sports Mix", ESPN 2 (United States) HD (720p)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
 
-#EXTINF:-1 tvg-id="ESPN.us@HD" tvg-logo="https://imgx.fubo.tv/station_logos/espn-hd_c.png" group-title="Sports",ESPN (United States) HD (720p)
+#EXTINF:-1 tvg-id="ESPN.us@HD" tvg-logo="https://imgx.fubo.tv/station_logos/espn-hd_c.png" group-title="Sports Mix",ESPN (United States) HD (720p)
 http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
 
-#EXTINF:-1 tvg-id="ESPN2.us@HD" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="Sports",ESPN 2 (United States) HD (720p)
+#EXTINF:-1 tvg-id="ESPN2.us@HD" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="Sports Mix",ESPN 2 (United States) HD (720p)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
 
-#EXTINF:-1 group-title="Sports" tvg-logo="https://i.imgur.com/HiBrysh.png",ESPNU HD
+#EXTINF:-1 group-title="Sports Mix" tvg-logo="https://i.imgur.com/HiBrysh.png",ESPNU HD
 http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8
 
 
@@ -808,111 +797,111 @@ http://tutele.lat:8080/live/Robert1/Robert1/509874.m3u8
 
 
 
-#EXTINF:-1 group-title="Sports" tvg-id="3664" tvg-logo="http://epg.one/img2/3635.png" tvg-rec="0",TSN 2
+#EXTINF:-1 group-title="Sports Mix" tvg-id="3664" tvg-logo="http://epg.one/img2/3635.png" tvg-rec="0",TSN 2
 https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/tsn2.m3u8
 
-#EXTINF:-1 group-title="Sports" tvg-id="3663" tvg-logo="http://epg.one/img2/3664.png" tvg-rec="0",TSN 3 
+#EXTINF:-1 group-title="Sports Mix" tvg-id="3663" tvg-logo="http://epg.one/img2/3664.png" tvg-rec="0",TSN 3 
 https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/tsn3.m3u8
 
-#EXTINF:-1 group-title="Sports" tvg-id="3664" tvg-logo="http://epg.one/img2/3588.png" tvg-rec="0",TSN 4
+#EXTINF:-1 group-title="Sports Mix" tvg-id="3664" tvg-logo="http://epg.one/img2/3588.png" tvg-rec="0",TSN 4
 https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/tsn4.m3u8
 
-#EXTINF:-1 group-title="Sports" tvg-id="3664" tvg-logo="http://epg.one/img2/88030.png" tvg-rec="0",TSN 5
+#EXTINF:-1 group-title="Sports Mix" tvg-id="3664" tvg-logo="http://epg.one/img2/88030.png" tvg-rec="0",TSN 5
 https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/tsn5.m3u8
 
-#EXTINF:-1 tvg-id="Unite8Sports1.in" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_CAFE_HD/images/LOGO_HD/LOGO_HD_F6ILcp4Kk_UNITE8-SPORTS-1_HD_264X144.webp" group-title="Sports",Unite8 Sports 1 HD (1080p)
+#EXTINF:-1 tvg-id="Unite8Sports1.in" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_CAFE_HD/images/LOGO_HD/LOGO_HD_F6ILcp4Kk_UNITE8-SPORTS-1_HD_264X144.webp" group-title="Sports Mix",Unite8 Sports 1 HD (1080p)
 http://116.90.120.149:8000/play/a125/index.m3u8
 
-#EXTINF:-1 tvg-id="Unite8Sports2.in" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SYMANDFLIX_HD/images/LOGO_HD/LOGO_HD_qVrE3q5rN_UNITE8-SPORTS-2_HD_264X144.webp" group-title="Sports", Unite8 Sports 2 HD (1080p)
+#EXTINF:-1 tvg-id="Unite8Sports2.in" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SYMANDFLIX_HD/images/LOGO_HD/LOGO_HD_qVrE3q5rN_UNITE8-SPORTS-2_HD_264X144.webp" group-title="Sports Mix", Unite8 Sports 2 HD (1080p)
 http://116.90.120.149:8000/play/a129/index.m3u8
 
-#EXTINF:-1 tvg-id="StarSports1.in@HD" tvg-logo="https://i.imgur.com/E5jjKHI.png" group-title="Sports",Star Sports 1 HD (1080p)
+#EXTINF:-1 tvg-id="StarSports1.in@HD" tvg-logo="https://i.imgur.com/E5jjKHI.png" group-title="Sports Mix",Star Sports 1 HD (1080p)
 http://116.90.120.149:8000/play/a11x/index.m3u8
 
-#EXTINF:-1 tvg-id="StarSports2.in@HD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_SPORTS_2/images/LOGO_HD/image.png" group-title="Sports",Star Sports 2 HD (1080p)
+#EXTINF:-1 tvg-id="StarSports2.in@HD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_SPORTS_2/images/LOGO_HD/image.png" group-title="Sports Mix",Star Sports 2 HD (1080p)
 http://116.90.120.149:8000/play/a120/index.m3u8
 
-#EXTINF:-1 tvg-name="Star Sports 1 HD" group-title="Sports" tvg-logo="https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/7482/1782284567482-h.jpg",Star Sports 1 HD
+#EXTINF:-1 tvg-name="Star Sports 1 HD" group-title="Sports Mix" tvg-logo="https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/7482/1782284567482-h.jpg",Star Sports 1 HD
 http://116.90.120.149:8000/play/a11x/index.m3u8
 
-#EXTINF:-1 tvg-name="Star Sports 2 HD" group-title="Sports" tvg-logo="https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/7957/1783000567957-h.jpg",Star Sports 2 HD
+#EXTINF:-1 tvg-name="Star Sports 2 HD" group-title="Sports Mix" tvg-logo="https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/7957/1783000567957-h.jpg",Star Sports 2 HD
 http://116.90.120.149:8000/play/a120/index.m3u8
 
-#EXTINF:-1 tvg-id="TSPORTS.bd" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/t_sports_hd.png" group-title="Sports",T Sports HD
+#EXTINF:-1 tvg-id="TSPORTS.bd" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/t_sports_hd.png" group-title="Sports Mix",T Sports HD
 http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/130714.ts
 
-#EXTINF:-1 group-title="Sports"tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/70/Astro_Football_(Oct_2024).png/revision/latest/scale-to-width-down/250?cb=20241121183458",Astro Football
+#EXTINF:-1 group-title="Sports Mix"tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/70/Astro_Football_(Oct_2024).png/revision/latest/scale-to-width-down/250?cb=20241121183458",Astro Football
 https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/astro1.m3u8
 
-#EXTINF:-1 group-title="Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0f/Astro_Grandstand_%282024%29.png",Astro Grandstard
+#EXTINF:-1 group-title="Sports Mix" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0f/Astro_Grandstand_%282024%29.png",Astro Grandstard
 https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/astro2.m3u8
 
-#EXTINF:-1 group-title="Sports" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/4e/Astro_Premier_%282D%29.png/revision/latest?cb=20240923165535",Astro Premier Leagua
+#EXTINF:-1 group-title="Sports Mix" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/4e/Astro_Premier_%282D%29.png/revision/latest?cb=20240923165535",Astro Premier Leagua
 https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/astro3.m3u8
 
-#EXTINF:-1 group-title="Sports" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/4e/Astro_Premier_%282D%29.png/revision/latest?cb=20240923165535",Astro Premier Leagua HD
+#EXTINF:-1 group-title="Sports Mix" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/4e/Astro_Premier_%282D%29.png/revision/latest?cb=20240923165535",Astro Premier Leagua HD
 https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/astro4.m3u8
 
-#EXTINF:-1 group-title="Sports" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/4e/Astro_Premier_%282D%29.png/revision/latest?cb=20240923165535",Astro Premier Leagua HD 2
+#EXTINF:-1 group-title="Sports Mix" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/4e/Astro_Premier_%282D%29.png/revision/latest?cb=20240923165535",Astro Premier Leagua HD 2
 https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/astro5.m3u8
 
 
-#EXTINF:-1 tvg-id="CanalPlusSport.fr@SD" tvg-logo="https://i.imgur.com/EOXnU15.png" group-title="Sports",Canal+ Sport (1080p) [Geo-blocked]
+#EXTINF:-1 tvg-id="CanalPlusSport.fr@SD" tvg-logo="https://i.imgur.com/EOXnU15.png" group-title="Sports Mix",Canal+ Sport (1080p) [Geo-blocked]
 http://tv.streambox.fr/live/testlivestream/testlivestream/31.m3u8
 
-#EXTINF:-1 tvg-id="CanalPlusSport2SK.sk@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/ab/CANAL%2B_SPORT_2.svg/revision/latest?cb=20241028202739" group-title="Sports",Canal+ Sport 2 SK
+#EXTINF:-1 tvg-id="CanalPlusSport2SK.sk@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/ab/CANAL%2B_SPORT_2.svg/revision/latest?cb=20241028202739" group-title="Sports Mix",Canal+ Sport 2 SK
 http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport2/live_fullhd?offsetSeconds=0
 
-#EXTINF:-1 tvg-id="CanalPlusSport3SK.sk@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/4c/CANAL%2B_SPORT_3.svg/revision/latest?cb=20241028202810" group-title="Sports",Canal+ Sport 3 SK
+#EXTINF:-1 tvg-id="CanalPlusSport3SK.sk@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/4c/CANAL%2B_SPORT_3.svg/revision/latest?cb=20241028202810" group-title="Sports Mix",Canal+ Sport 3 SK
 http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport3/live_fullhd?offsetSeconds=0
 
-#EXTINF:-1 tvg-id="CanalPlusSport4SK.sk@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/82/CANAL%2B_SPORT_4.svg/revision/latest?cb=20241028202820" group-title="Sports",Canal+ Sport 4 SK
+#EXTINF:-1 tvg-id="CanalPlusSport4SK.sk@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/82/CANAL%2B_SPORT_4.svg/revision/latest?cb=20241028202820" group-title="Sports Mix",Canal+ Sport 4 SK
 http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport4/live_fullhd?offsetSeconds=0
 
-#EXTINF:-1 tvg-id="CanalPlusSport5SK.sk@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/39/CANAL%2B_SPORT_5.svg/revision/latest?cb=20241028202829" group-title="Sports",Canal+ Sport 5 SK
+#EXTINF:-1 tvg-id="CanalPlusSport5SK.sk@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/39/CANAL%2B_SPORT_5.svg/revision/latest?cb=20241028202829" group-title="Sports Mix",Canal+ Sport 5 SK
 http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport5/live_fullhd?offsetSeconds=0
 
-#EXTINF:-1 tvg-id="CanalPlusSport6SK.sk@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/3b/Canal%2B_Sport_6.svg/revision/latest?cb=20251106141229" group-title="Sports",Canal+ Sport 6 SK
+#EXTINF:-1 tvg-id="CanalPlusSport6SK.sk@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/3b/Canal%2B_Sport_6.svg/revision/latest?cb=20251106141229" group-title="Sports Mix",Canal+ Sport 6 SK
 http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport6/live_fullhd?offsetSeconds=0
 
-#EXTINF:-1 tvg-id="CanalPlusSport7SK.sk@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/03/Canal%2B_Sport_7.svg/revision/latest?cb=20251106141245" group-title="Sports",Canal+ Sport 7 SK
+#EXTINF:-1 tvg-id="CanalPlusSport7SK.sk@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/03/Canal%2B_Sport_7.svg/revision/latest?cb=20251106141245" group-title="Sports Mix",Canal+ Sport 7 SK
 http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport7/live_fullhd?offsetSeconds=0
 
-#EXTINF:-1 tvg-id="CanalPlusSport8SK.sk@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/64/Canal%2B_Sport_8.svg/revision/latest?cb=20251106141257" group-title="Sports",Canal+ Sport 8 SK
+#EXTINF:-1 tvg-id="CanalPlusSport8SK.sk@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/64/Canal%2B_Sport_8.svg/revision/latest?cb=20251106141257" group-title="Sports Mix",Canal+ Sport 8 SK
 http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport8/live_fullhd?offsetSeconds=0
 
-#EXTINF:-1 tvg-id="BicolorPlus.pe@SD" tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/09/24/00/1790182833200/6a8e1eb7f5d6_640_360.png" group-title="Sports",Bicolor+ (720p)
+#EXTINF:-1 tvg-id="BicolorPlus.pe@SD" tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/09/24/00/1790182833200/6a8e1eb7f5d6_640_360.png" group-title="Sports Mix",Bicolor+ (720p)
 https://live-evg10.tv360.bitel.com.pe/bitel/bicolorfree_abr/playlist.m3u8
 
-#EXTINF:-1 tvg-id="BicolorPlusPremium2.pe@SD" tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/09/24/03/1790194132371/1e57475a9a6b_640_360.png" group-title="Sports",Bicolor+ Premium 2 (720p)
+#EXTINF:-1 tvg-id="BicolorPlusPremium2.pe@SD" tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/09/24/03/1790194132371/1e57475a9a6b_640_360.png" group-title="Sports Mix",Bicolor+ Premium 2 (720p)
 https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium2_abr/playlist.m3u8
 
-#EXTINF:-1 tvg-id="BicolorPlusPremium3.pe@SD" tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/09/24/03/1790194198636/d91910da3254_640_360.png" group-title="Sports",Bicolor+ Premium 3 (720p)
+#EXTINF:-1 tvg-id="BicolorPlusPremium3.pe@SD" tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/09/24/03/1790194198636/d91910da3254_640_360.png" group-title="Sports Mix",Bicolor+ Premium 3 (720p)
 https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium3_abr/playlist.m3u8
 
-#EXTINF:-1 tvg-id="BicolorPlusPremium.pe@SD" tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/09/24/00/1790183086681/1dff7002a22a_640_360.png" group-title="Sports",Bicolor+ Premium [Geo-blocked]
+#EXTINF:-1 tvg-id="BicolorPlusPremium.pe@SD" tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/09/24/00/1790183086681/1dff7002a22a_640_360.png" group-title="Sports Mix",Bicolor+ Premium [Geo-blocked]
 https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium_abr/bitel/bicolorpremium_720p/chunks.m3u8
 
-#EXTINF:-1 group-title="Sports" tvg-id="KHLPrime.ru", KHL Prime 🇯🇵
+#EXTINF:-1 group-title="Sports Mix" tvg-id="KHLPrime.ru", KHL Prime 🇯🇵
 https://fs.uplink.kz/khl_prime/mono.m3u8?token=onlinetv2
 
-#EXTINF:-1 tvg-id="L1.pe@SD" tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="Sports",L1 (1080p)
+#EXTINF:-1 tvg-id="L1.pe@SD" tvg-logo="https://i.imgur.com/eRmXneK.png" group-title="Sports Mix",L1 (1080p)
 http://45.4.1.201:8000/play/a1ai/index.m3u8
 
-#EXTINF:-1 tvg-id="L1Max.pe@SD" tvg-logo="https://i.imgur.com/2fziU2B.png" group-title="Sports",L1 Max (1080p)
+#EXTINF:-1 tvg-id="L1Max.pe@SD" tvg-logo="https://i.imgur.com/2fziU2B.png" group-title="Sports Mix",L1 Max (1080p)
 http://190.93.224.42/LIGA-1-MAX/index.m3u8
 
-#EXTINF:-1 tvg-id="SportPlusQazaqstan.kz@SD" tvg-logo="https://i.imgur.com/vIV7x6n.png" group-title="Sports",Sport+ Qazaqstan (1080p)
+#EXTINF:-1 tvg-id="SportPlusQazaqstan.kz@SD" tvg-logo="https://i.imgur.com/vIV7x6n.png" group-title="Sports Mix",Sport+ Qazaqstan (1080p)
 https://fs.uplink.kz/sport+/mono.m3u8?token=onlinetv
 
-#EXTINF:-1 tvg-id="MatchPremier.ru@SD" tvg-logo="https://i.imgur.com/GQPyHYK.png" group-title="Sports",Match! Premier
+#EXTINF:-1 tvg-id="MatchPremier.ru@SD" tvg-logo="https://i.imgur.com/GQPyHYK.png" group-title="Sports Mix",Match! Premier
 http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8
 
-#EXTINF:-1 tvg-name="Setanta Sports+ Georgia" group-title="Sports" tvg-logo="https://i.imgur.com/ZtoZQUV.png",Setanta Sports+ Georgia
+#EXTINF:-1 tvg-name="Setanta Sports+ Georgia" group-title="Sports Mix" tvg-logo="https://i.imgur.com/ZtoZQUV.png",Setanta Sports+ Georgia
 http://85.117.61.84/setanta2/index.m3u8
 
-#EXTINF:-1 tvg-name="Setanta Sports 1 Eurasia" group-title="Sports" tvg-logo="https://i.imgur.com/zlJK7ca.png",Setanta Sports 1  🇺🇦
+#EXTINF:-1 tvg-name="Setanta Sports 1 Eurasia" group-title="Sports Mix" tvg-logo="https://i.imgur.com/zlJK7ca.png",Setanta Sports 1  🇺🇦
 http://stream.mcquack.net/234/index.m3u8
 
-#EXTINF:-1 tvg-name="Setanta Sports 2 Eurasia" group-title="Sports" tvg-logo="https://i.imgur.com/ouHunnK.png",Setanta Sports 2  🇺🇦
+#EXTINF:-1 tvg-name="Setanta Sports 2 Eurasia" group-title="Sports Mix" tvg-logo="https://i.imgur.com/ouHunnK.png",Setanta Sports 2  🇺🇦
 http://stream.mcquack.net/235/index.m3u8
