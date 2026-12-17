@@ -1,3 +1,4 @@
+21d5b003297ff0a7235df8874b46516ad9188895b6a74ec801efc4fa11b2e03d
 3663
 3664
 5Gold.il@SD
@@ -10,6 +11,7 @@ abcwabc.us
 AdventureEarth.de@SD
 AfroLandTV.us
 AlJazeera.English.net
+ASports.sports
 AutenticTravel.de@SD
 BBC.NEWS.HD.uk
 BBC.One.Lon.HD.uk
@@ -20,18 +22,6 @@ beinsports.us
 beINSports1Turk.tr@SD
 beINSports3.qa
 BEKSports.us@West
-BicolorPlus.pe@SD
-BicolorPlusPremium.pe@SD
-BicolorPlusPremium2.pe@SD
-BicolorPlusPremium3.pe@SD
-CanalPlusSport.fr@SD
-CanalPlusSport2SK.sk@SD
-CanalPlusSport3SK.sk@SD
-CanalPlusSport4SK.sk@SD
-CanalPlusSport5SK.sk@SD
-CanalPlusSport6SK.sk@SD
-CanalPlusSport7SK.sk@SD
-CanalPlusSport8SK.sk@SD
 CBC.News.Network.HD.ca2
 CBS TV
 CBS.News.National.Stream.us2
@@ -39,50 +29,55 @@ CBS.Sports.Network.HD.us2
 CBS.Streaming.SD.East.feed.us2
 CBS.us@KCCI
 CBSSportsGolazoNetwork.us@SD
+CityNewsToronto.ca@SD
 CNA.sg
 CNN.International.us2
 Comedy TV
 Court.TV.us2
 Create.us
+Crime & Justice
 Crime360.us
-custom.bein.sports.1
 Disney.Junior.HD.us2
 Disney.XD.us2
-DW.English.[EU].ua
+DW.English.de
 ESPN.us@HD
 ESPN2.us@HD
 Euronews.uk
-Eurosport1.fr@UK
-Eurosport2.fr@UK
+EurovisionSport.uk@Europe
 FIFAPlus.uk@English
+Fox.501.au
 Fox.us
 FoxSportsNews.au
 foxwnyw.us
 FRANCE.24.HD.uk
+FreeTVMoviesFeelGood.il@SD
 FTFSports.us@SD
 FuboSportsNetwork.us@HD
 FuboSportsNetwork.us@SD
 Game.Show.Network.HD.us2
+GameShowCentral.us@SD
 geFast.br@SD
 Global.BC.ca2
 GolazoNetwork.us@SD
-GolfChannel.cz@SD
-goltv.us
 Hallmark.Channel.HD.us2
+History Hunters
+History2.cz@SD
 ITV1.HD.uk
 ITV2.HD.uk
 ITV3.HD.uk
 ITV4.HD.uk
-KHLPrime.ru
 Knowledge.Network.ca2
 KozoomTV.fr@SD
-L1.pe@SD
-L1Max.pe@SD
+KPVMLD251.us@HD
 LEquipe.fr@SD
 LOCALISH.EASTERN.us2
 Madlanga Commission
-MatchPremier.ru@SD
 Mindset.za
+MoviesAction.sa@SD
+MovieSphere.us@AU
+MovieSphere.us@UK
+MovieSphere.us@US
+MovieSphereGold.us@WFXT
 NBC News NOW
 NBC.Comedy.Vault.us2
 NBC.East.Stream.us2
@@ -108,6 +103,9 @@ plex.tv.Get.Factual.plex
 plex.tv.REELZ.Famous.&amp;.Infamous.plex
 plex.tv.Spark.TV.Light.&amp;.Love.plex
 RedBullTV.at
+Reelz.us@SD
+ReloadPlay.gr@SD
+Roar.us@WTVF
 SABC.1.HD.za
 SABC.2.HD.za
 SABC.3.HD.za
@@ -120,11 +118,12 @@ Sky.News.HD.uk
 SkySp.PL.HD.uk
 Sony One Comedy HITS
 Sportitalia.it@SD
-SportPlusQazaqstan.kz@SD
-StarSports1.in@HD
-StarSports2.in@HD
+StarMoviesMiddleEast.ae@SD
+Telesur.ve@EnglishHD
 TennisChannel.us@Plus2
 TennisChannel.us@SD
+TGJunior.us@SD
+TheJamieOliverChannel.us
 TNTSports1.uk@SD
 TNTSports2.uk@SD
 TNTSports3.uk@SD
@@ -133,9 +132,9 @@ TRT.WORLD.HD.tr
 TSPORTS.bd
 TVO.ca2
 TyCSports.ar@SD
-Unite8Sports1.in
-Unite8Sports2.in
+US700010XK
 USA.Network.HD.us2
 WildEarth.za
 Wion.in
 WNBC-DT.us_locals1
+WTVJDT1.us
