@@ -38,7 +38,7 @@ https://globecast.live/Mindset/tracks-v1a1/mono.ts.m3u8?token=odr9Nx6RlSVDy0
 http://41.205.93.154/NICKTOONS/index.m3u8
 
 #EXTINF:-1 tvg-chno="011" tvg-id="" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s12131_dark_360w_270h.png" group-title="Kids", Cartoon Network 🇭🇰 (skygo)
-
+https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8
 
 #EXTINF:-1 tvg-chno="012" tvg-id="Disney.XD.us2" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/disney-xd-us.png?raw=true" group-title="Kids" , Disney XD 🇺🇸
 
@@ -736,6 +736,8 @@ http://85.237.89.160:9590/usa-s/NBC-HD/index.m3u8
 http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
 
 #EXTINF:-1 tvg-chno="" tvg-id=""  tvg-logo="http://pirostv.lat:8080/images/LEIDO0TYILZMib3QdPsaSAFGN1q83WZ77m3-laKosmbbir_6q1Es8kdf5HwreoV3tTTik_dmmPh_IKIAwr7VCjlXJ3pvtMR-_Ks-7aiJyhY.png" group-title="Sports Mix", FS 1
+
+
 
 #EXTINF:-1 tvg-chno="" tvg-id=""  tvg-logo="http://pirostv.lat:8080/images/LEIDO0TYILZMib3QdPsaSAFGN1q83WZ77m3-laKosmY6O9cgu30pMlxEaws_Puc0_T3tPkpApfkU58AwaGgPBfj7RujuxdMwjrC2qbvaWlI.png" group-title="Sports Mix", Fox Soccer Plus 
 
