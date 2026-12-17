@@ -44,6 +44,7 @@ https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8
 
 
 #EXTINF:-1 tvg-chno="013" tvg-id="Nickelodeon.HD.us2" tvg-name="Nickelodeon East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/ad/NICK2023.png" group-title="Kids",Nickelodeon East 🇺🇸
+http://85.237.89.70:9590/uk-s/Nickelodeon/index.m3u8
 
 #EXTINF:-1 tvg-chno="014" tvg-id="" tvg-logo="https://www.pngall.com/wp-content/uploads/15/Disney-Channel-Logo-No-Background.png" group-title="Kids",Disney Channel 🇺🇸 (4.30.180.36)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -152,6 +153,7 @@ https://mblenmain01.telesur.ultrabase.net/mblivev3/hd/playlist.m3u8
 #http://18d3f41f.cbilant.com/iptv/AL5DDQ6V95N4M8/19176/index.m3u8
 #http://alphaxpanel.com:80/hclenander@gmail.com/aha7rkNaPm/276754
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_one/live.livx/playlist.m3u8
+
 
 #EXTINF:-1 tvg-chno="" tvg-id="BBC.Two.HD.uk" tvg-name="BBC 2" tvg-logo="https://github.com/iprtl/tv-logos/blob/main/countries/united-kingdom/bbc-two-uk.png?raw=true" group-title="World TV", BBC 2 🇬🇧 (n-5-1.eu.cdn-redge)
 #http://18d3f41f.cbilant.com/iptv/AL5DDQ6V95N4M8/19177/index.m3u8
@@ -290,7 +292,7 @@ https://dbrb49pjoymg4.cloudfront.net/10001/99951379/hls/playlist.m3u8?ads.xumo_c
 https://a-cdn.klowdtv.com/live2/reelz_720p/playlist.m3u8
 
 #EXTINF:-1 tvg-chno="" group-title="World TV" tvg-id="plex.tv.REELZ.Famous.&amp;.Infamous.plex" tvg-name="" tvg-logo="https://i.imgur.com/czrTtNK.png" , Reelz Famous & Infamous 🇺🇸 (xumo)
-ttps://linear-190.frequency.stream/mt/vizio/190/hls/master/playlist.m3u8
+https://linear-190.frequency.stream/mt/vizio/190/hls/master/playlist.m3u8
 
 #EXTINF:-1 tvg-chno="" tvg-id="plex.tv.Ebony.TV.by.Lionsgate.plex" tvg-logo="https://provider-static.plex.tv/epg/cms/production/234d5377-ab07-41bf-acd6-34c17c1c051a/EbonyTV_Plex_Logo_Light_1500x1000.png" group-title="World TV", Ebony TV by Lionsgate 🇺🇸  (cloudfront)
 
@@ -678,6 +680,10 @@ https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/tsn5.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 #EXTVLCOPT:network-caching=1000
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_en_hd/index.m3u8
+
+
+#EXTINF:-1 group-title="Sports Mix",beIN 2 ENG
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1313540
 
 #EXTINF:-1 tvg-id="beINSports1Turk.tr@SD" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/beinsports.png" tvg-backup="https://alemdar.e56334ad5bbbc0ca4c80f717246c2500.cfd/mdalemdar/bein1/index.m3u8" group-title="Sports Mix",beIN Sports 1 Turk (andro)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
