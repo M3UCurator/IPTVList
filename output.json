@@ -7,11 +7,11 @@
     "live": true,
     "videoId": "NLytYOa3sRQ",
     "url": "https://www.youtube.com/watch?v=NLytYOa3sRQ",
-    "title": null,
-    "thumbnail": null,
+    "title": "Nomina @sabcdigitalnews Morning Live - Interview and Performance of \"Rice\" & \"Closer to you\"",
+    "thumbnail": "https://i.ytimg.com/vi/NLytYOa3sRQ/maxresdefault.jpg",
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-16T23:30:57Z"
+    "fetchedAt": "2026-12-17T04:54:52Z"
   },
   {
     "name": "Newslive SA",
@@ -25,7 +25,7 @@
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-16T23:31:02Z"
+    "fetchedAt": "2026-12-17T04:54:55Z"
   },
   {
     "name": "Newsroom Africa",
@@ -39,7 +39,7 @@
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-16T23:31:05Z"
+    "fetchedAt": "2026-12-17T04:54:58Z"
   },
   {
     "name": "BBC News",
@@ -47,13 +47,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "FyGjQeuXyK0",
-    "url": "https://www.youtube.com/watch?v=FyGjQeuXyK0",
+    "videoId": "u-XwCGwmcYQ",
+    "url": "https://www.youtube.com/watch?v=u-XwCGwmcYQ",
     "title": null,
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-16T23:31:09Z"
+    "fetchedAt": "2026-12-17T04:55:02Z"
   },
   {
     "name": "CNN",
@@ -61,13 +61,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "QN2HEtW37zQ",
-    "url": "https://www.youtube.com/watch?v=QN2HEtW37zQ",
+    "videoId": "cDCXllYr7X0",
+    "url": "https://www.youtube.com/watch?v=cDCXllYr7X0",
     "title": null,
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-16T23:31:13Z"
+    "fetchedAt": "2026-12-17T04:55:06Z"
   },
   {
     "name": "Al Jazeera English",
@@ -75,13 +75,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "k_i278LvKOw",
-    "url": "https://www.youtube.com/watch?v=k_i278LvKOw",
+    "videoId": "gCNeDWCI0vo",
+    "url": "https://www.youtube.com/watch?v=gCNeDWCI0vo",
     "title": null,
     "thumbnail": null,
     "startedAt": null,
-    "viewers": null,
-    "fetchedAt": "2026-12-16T23:31:16Z"
+    "viewers": 5510,
+    "fetchedAt": "2026-12-17T04:55:09Z"
   },
   {
     "name": "DW News",
@@ -89,13 +89,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "sYs78xBQYBw",
-    "url": "https://www.youtube.com/watch?v=sYs78xBQYBw",
+    "videoId": "khAybGDuKng",
+    "url": "https://www.youtube.com/watch?v=khAybGDuKng",
     "title": null,
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-16T23:31:20Z"
+    "fetchedAt": "2026-12-17T04:55:13Z"
   },
   {
     "name": "Sky News",
@@ -103,13 +103,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "Z6Ox3znVGik",
-    "url": "https://www.youtube.com/watch?v=Z6Ox3znVGik",
-    "title": null,
-    "thumbnail": null,
-    "startedAt": null,
-    "viewers": 305,
-    "fetchedAt": "2026-12-16T23:31:24Z"
+    "videoId": "7q3wIbcaXL4",
+    "url": "https://www.youtube.com/watch?v=7q3wIbcaXL4",
+    "title": "Mornings with Ridge and Frost | Thursday 17 December 2026",
+    "thumbnail": "https://i.ytimg.com/vi/7q3wIbcaXL4/maxresdefault.jpg?v=6b226a7c",
+    "startedAt": "2026-12-17T06:00:00+00:00",
+    "viewers": null,
+    "fetchedAt": "2026-12-17T04:55:17Z"
   },
   {
     "name": "France 24 English",
@@ -123,7 +123,7 @@
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-16T23:31:28Z"
+    "fetchedAt": "2026-12-17T04:55:20Z"
   },
   {
     "name": "Reuters",
@@ -131,13 +131,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "K0WV83xGyLg",
-    "url": "https://www.youtube.com/watch?v=K0WV83xGyLg",
+    "videoId": "o1HuSRO9ex8",
+    "url": "https://www.youtube.com/watch?v=o1HuSRO9ex8",
     "title": null,
     "thumbnail": null,
     "startedAt": null,
-    "viewers": null,
-    "fetchedAt": "2026-12-16T23:31:31Z"
+    "viewers": 20,
+    "fetchedAt": "2026-12-17T04:55:24Z"
   },
   {
     "name": "The New York Times",
@@ -151,7 +151,7 @@
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-16T23:31:35Z"
+    "fetchedAt": "2026-12-17T04:55:28Z"
   },
   {
     "name": "Al Jazeera Mubasher",
@@ -159,12 +159,12 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "ZTphFnsK4dY",
-    "url": "https://www.youtube.com/watch?v=ZTphFnsK4dY",
+    "videoId": "ndRToC2EsVM",
+    "url": "https://www.youtube.com/watch?v=ndRToC2EsVM",
     "title": null,
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-16T23:31:39Z"
+    "fetchedAt": "2026-12-17T04:55:31Z"
   }
 ]
