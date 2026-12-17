@@ -138,6 +138,10 @@ https://aka-live1050.delivery.roku.com/a48b72c9-5755-4ede-9dac-9e51e4ca5cc8/t2-o
 
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="News" tvg-logo="https://imgx.fubo.tv/station_logos/fox_c.png", FOX 5 🇺🇸 (cloudfront)
 
+
+#EXTINF:-1 tvg-id="WTVJDT1.us" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/movies.png" group-title="Movies",WTVJ NBC 6 (nexgen)
+https://streamer2.nexgen.bz/NBC/index.m3u8
+
 #EXTINF:-1 tvg-id="Telesur.ve@EnglishHD" tvg-logo="https://i.imgur.com/P50VjRX.png" group-title="News",Telesur English 🇻🇪 (ultrabase)
 https://mblenmain01.telesur.ultrabase.net/mblivev3/hd/playlist.m3u8
 
@@ -310,8 +314,11 @@ http://41.205.93.154/BRAVO/index.m3u8
 #EXTINF:-1 tvg-chno="" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/us/LawCrime.us.png" group-title="World TV", Law & crime 🇺🇸 
 https://a-cdn.klowdtv.com/live3/law_720p/playlist.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="World TV",Crime & Justice 🇺🇸 (cloudfront)
-https://d1vsdt3c2xcxl2.cloudfront.net/playlist.m3u8
+#EXTINF:-1 tvg-id="Crime & Justice" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/crime_and_justice.png" group-title="World TV",Crime & Justice 🇺🇸 (cloudfront)
+https://d1vsdt3c2xcxl2.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-h309rib7av3rk/playlist.m3u8
+
+#EXTINF:-1 tvg-id="US700010XK" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/witness_to_justice.png" group-title="World TV",Witness to Justice
+https://dxwldsv8fdzik.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-l2dz2a7mdvmzc/v1/aenetworks_witnesstojustice_1/samsungheadend_us/latest/main/hls/playlist.m3u8
 
 #EXTINF:-1 tvg-chno="" group-title="World TV"  tvg-id="" tvg-name="", ABC 2020 🇺🇸 (cloudfront)
 https://d4bq78o8d5tf5.cloudfront.net/ABC_2020_4.m3u8
@@ -386,8 +393,13 @@ https://cb0c87cc605942ff9766a4e6744bbadc.mediatailor.us-east-1.amazonaws.com/v1/
 #EXTINF:-1 tvg-id="AdventureEarth.de@SD" tvg-name="Adventure Earth" tvg-logo="https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/adventureearth_white.png" group-title="World TV",Adventure Earth 🇺🇸 (amazonaws)
 https://a57e9c69976649b582a8d7604c00e69a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AdventureEarth/playlist.m3u8
 
+# ===== Eductional =====
 
+#EXTINF:-1 tvg-id="History Hunters" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/history_hunters.png" group-title="Educational",History Hunters
+https://amg00841-amg00841c7-rakuten-uk-2820.playouts.now.amagi.tv/playlist/amg00841-aeemeafast-historyhuntersrakuten-rakutenuk/playlist.m3u8
 
+#EXTINF:-1 tvg-id="History2.cz@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/history2.png" group-title="Educational",History2
+http://88.212.15.50/live/test_h2/playlist.m3u8
 # ===== Movies =====
 #EXTINF:-1 tvg-id="MovieSphere.us@US" tvg-logo="https://i.imgur.com/h1ejU90.png" group-title="Movies",MovieSphere 🇺🇸 (amagi)
 https://amg00353-lionsgatestudio-moviesphere-xumo-zh5u0.amagi.tv/playlist.m3u8
@@ -604,7 +616,11 @@ https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/4748.ts
 #EXTINF:-1 tvg-id="TSPORTS.bd" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/t_sports_hd.png" group-title="Sports Mix",T Sports 🇧🇩 (rgkkw)
 http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/130714.ts
 
-#EXTINF:-1 tvg-chno="" group-title="Sports Mix" tvg-id="" tvg-name="" tvg-logo="https://ottking.top/app/uploads/tv_image/willow-hd-tv.png", Willow TV (aynaott)
+#EXTINF:-1 tvg-chno="" group-title="Sports Mix" tvg-id="" tvg-name="" tvg-logo="https://ottking.top/app/uploads/tv_image/willow-hd-tv.png", Willow TV 
+https://warm-caverns-48629-92fab798385f.herokuapp.com/https://d36r8jifhgsk5j.cloudfront.net/Willow_TV540p.m3u8
+
+#EXTINF:-1 tvg-id="ASports.sports" tvg-logo="https://imglink.cc/cdn/d4W6mvjalX.png" group-title="Sports Mix",CricBuzz
+http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/2494.ts
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/Willow_Sports_dark_Background_1500_1000_color.png" group-title="Sports Mix",Willow 2 (vexiumis.top)
 #http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/23943.ts
