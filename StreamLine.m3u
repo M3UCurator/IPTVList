@@ -110,7 +110,7 @@ https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
 #EXTINF:-1 tvg-chno="" tvg-id="CBC.News.Network.HD.ca2" tvg-name="CBC News Network" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s124721_dark_360w_270h.png" group-title="News",CBC News Network 🇨🇦 (cloudfront)
 
 #EXTINF:-1 tvg-chno=""   tvg-id="Euronews.uk"  tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/euronews.png" group-title="News", Euronews 🇫🇷 (cloudfront)
-
+https://cdn-euronews.akamaized.net/live/eds/euronews-en/25002/index.m3u8
 
 #EXTINF:-1 tvg-chno="" tvg-id="FRANCE.24.HD.uk" tvg-logo="https://github.com/iprtl/tv-logos/blob/main/countries/france/france-24-fr.png?raw=true" group-title="News", France24 🇫🇷 (france24)
 #https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_2300.m3u8
@@ -403,6 +403,11 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-ionmystery-ta
 #EXTINF:-1 tvg-id="StarMoviesMiddleEast.ae@SD" tvg-logo="https://i.imgur.com/JhT3k6R.png" group-title="Movies",Star Movies Middle East 🇦🇪 (edge01.cdn.omxx)
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_star_movies_hd/index.m3u8
 
+#EXTINF:-1 tvg-id="FreeTVMoviesFeelGood.il@SD" tvg-logo="https://antifriz.tv/storage/images/channel_logos/a120d1faf7d9b1335944a248a25844bf.png" group-title="Movies",FreeTV Movies Feel Good 🇮🇱 (edge01.cdn.omxx)
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/feel_good/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-chno="788"  tvg-id="MoviesAction.sa@SD" tvg-logo="https://i.imgur.com/NIVhISa.png" group-title="Movies",Movies Action  (shd-amg-fast.edgenextcdn)
+https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/XD1Tpet.png" group-title="Movies",Star Action (85.237.89.159)
