@@ -11,7 +11,7 @@
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-18T00:54:35Z"
+    "fetchedAt": "2026-12-18T06:17:46Z"
   },
   {
     "name": "Newslive SA",
@@ -25,7 +25,7 @@
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-18T00:54:38Z"
+    "fetchedAt": "2026-12-18T06:17:50Z"
   },
   {
     "name": "Newsroom Africa",
@@ -39,7 +39,7 @@
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-18T00:54:42Z"
+    "fetchedAt": "2026-12-18T06:17:54Z"
   },
   {
     "name": "BBC News",
@@ -53,7 +53,7 @@
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-18T00:54:45Z"
+    "fetchedAt": "2026-12-18T06:17:57Z"
   },
   {
     "name": "CNN",
@@ -63,11 +63,11 @@
     "live": true,
     "videoId": "uESH_J3xCkQ",
     "url": "https://www.youtube.com/watch?v=uESH_J3xCkQ",
-    "title": "A mother on child loss and ‘trying every day to survive’",
-    "thumbnail": "https://i.ytimg.com/vi/uESH_J3xCkQ/maxresdefault.jpg?v=6b2441f5",
-    "startedAt": "2026-12-18T02:15:00+00:00",
+    "title": null,
+    "thumbnail": null,
+    "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-18T00:54:50Z"
+    "fetchedAt": "2026-12-18T06:18:01Z"
   },
   {
     "name": "Al Jazeera English",
@@ -80,8 +80,8 @@
     "title": null,
     "thumbnail": null,
     "startedAt": null,
-    "viewers": 4921,
-    "fetchedAt": "2026-12-18T00:54:54Z"
+    "viewers": 7747,
+    "fetchedAt": "2026-12-18T06:18:05Z"
   },
   {
     "name": "DW News",
@@ -89,13 +89,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "062trecpJwM",
-    "url": "https://www.youtube.com/watch?v=062trecpJwM",
+    "videoId": "aAZh2XM-dl4",
+    "url": "https://www.youtube.com/watch?v=aAZh2XM-dl4",
     "title": null,
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-18T00:54:57Z"
+    "fetchedAt": "2026-12-18T06:18:09Z"
   },
   {
     "name": "Sky News",
@@ -103,13 +103,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "4CEdnpDR-Rg",
-    "url": "https://www.youtube.com/watch?v=4CEdnpDR-Rg",
+    "videoId": "bfNug2t8nKE",
+    "url": "https://www.youtube.com/watch?v=bfNug2t8nKE",
     "title": null,
     "thumbnail": null,
     "startedAt": null,
-    "viewers": null,
-    "fetchedAt": "2026-12-18T00:55:01Z"
+    "viewers": 119,
+    "fetchedAt": "2026-12-18T06:18:13Z"
   },
   {
     "name": "France 24 English",
@@ -123,7 +123,7 @@
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-18T00:55:05Z"
+    "fetchedAt": "2026-12-18T06:18:16Z"
   },
   {
     "name": "Reuters",
@@ -131,13 +131,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "IvHmi6tVbOc",
-    "url": "https://www.youtube.com/watch?v=IvHmi6tVbOc",
+    "videoId": "GUeQVIgz-xs",
+    "url": "https://www.youtube.com/watch?v=GUeQVIgz-xs",
     "title": null,
     "thumbnail": null,
     "startedAt": null,
-    "viewers": null,
-    "fetchedAt": "2026-12-18T00:55:09Z"
+    "viewers": 120,
+    "fetchedAt": "2026-12-18T06:18:20Z"
   },
   {
     "name": "The New York Times",
@@ -151,7 +151,7 @@
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-18T00:55:12Z"
+    "fetchedAt": "2026-12-18T06:18:24Z"
   },
   {
     "name": "Al Jazeera Mubasher",
@@ -159,12 +159,12 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "_q3acegk-bA",
-    "url": "https://www.youtube.com/watch?v=_q3acegk-bA",
+    "videoId": "xaby-qXgoek",
+    "url": "https://www.youtube.com/watch?v=xaby-qXgoek",
     "title": null,
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-18T00:55:16Z"
+    "fetchedAt": "2026-12-18T06:18:28Z"
   }
 ]
