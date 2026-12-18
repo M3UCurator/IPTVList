@@ -1,4 +1,6 @@
+21715a5cde47c83c6eeb617b5f1b4b3d000c5dd525df37da98057d3537dd656e
 21d5b003297ff0a7235df8874b46516ad9188895b6a74ec801efc4fa11b2e03d
+2585d32ad4c5a0ededb7a66a33d92e34dd2ecb57819343c739df23c17bc7a056
 3663
 3664
 5Gold.il@SD
@@ -17,6 +19,7 @@ BBC.NEWS.HD.uk
 BBC.One.Lon.HD.uk
 BBC.Three.HD.uk
 BBC.Two.HD.uk
+BBCDrama.uk@US
 beIN.Sports.USA.HD.us2
 beinsports.us
 beINSports1Turk.tr@SD
@@ -72,6 +75,7 @@ KPVMLD251.us@HD
 LEquipe.fr@SD
 LOCALISH.EASTERN.us2
 Madlanga Commission
+Mayday: Air Disaster
 Mindset.za
 MoviesAction.sa@SD
 MovieSphere.us@AU
