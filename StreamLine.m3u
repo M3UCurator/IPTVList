@@ -46,6 +46,9 @@ https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8
 #EXTINF:-1 tvg-chno="013" tvg-id="Nickelodeon.HD.us2" tvg-name="Nickelodeon East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/ad/NICK2023.png" group-title="Kids",Nickelodeon East 🇺🇸
 http://85.237.89.70:9590/uk-s/Nickelodeon/index.m3u8
 
+#EXTINF:-1 tvg-chno="013" tvg-id="Nickelodeon.HD.us2" tvg-name="Nickelodeon" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/ad/NICK2023.png" group-title="Kids",Nickelodeon 🇺🇸 
+http://62.210.114.45:4321/stream/nickth/stream.m3u8/stream.m3u8/stream2994.ts
+
 #EXTINF:-1 tvg-chno="014" tvg-id="" tvg-logo="https://www.pngall.com/wp-content/uploads/15/Disney-Channel-Logo-No-Background.png" group-title="Kids",Disney Channel 🇺🇸 (4.30.180.36)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://4.30.180.36:8420/disneychannel/index.m3u8?token=test
@@ -363,6 +366,15 @@ https://alt-al.otteravision.com/alt/al/al.m3u8
 #EXTINF:-1 tvg-id="" group-title="World TV", Come Dine With Me 🇦🇺 (amagi)
 https://amg00654-itv-amg00654c2-samsung-au-925.playouts.now.amagi.tv/itv-cdwmug/playlist.m3u8
 
+#EXTINF:-1 tvg-id="BBCDrama.uk@US" tvg-logo="https://i.imgur.com/HctHhLL.png" group-title="World TV",BBC Drama US 
+https://linear-938.frequency.stream/mt/vizio/938/hls/master/playlist.m3u8
+
+#EXTINF:-1 tvg-id="2585d32ad4c5a0ededb7a66a33d92e34dd2ecb57819343c739df23c17bc7a056" group-title="World TV",Cars.TV 
+https://a-cdn.klowdtv.com/live2/carstv_720p/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Mayday: Air Disaster" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mayday_air_disaster.png" group-title="World TV",Mayday: Air Disaster
+https://d1vx4007e1im6x.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-dky7xycz2xs4b/playlist.m3u8
+
 #EXTINF:-1 group-title="World TV" tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Telemundo_logo_2018.svg/960px-Telemundo_logo_2018.svg.png", Telemundo 🇲🇽 (akamaized)
 https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master.m3u8
 
@@ -371,6 +383,9 @@ https://aegis-cloudfront-1.tubi.video/8d1f164d-34ef-4f70-b948-ae33826a0aaa/playl
 
 #EXTINF:-1 tvg-id="NBC.us@KSHBTV" tvg-logo="https://i.imgur.com/nxY84W5.png" group-title="World TV",NBC KSHB-TV 🇺🇸 (uplynk) 
 https://content.uplynk.com/channel/50d0fa1b042945a3a4f550f9b8412c83.m3u8
+
+#EXTINF:-1 tvg-id="21715a5cde47c83c6eeb617b5f1b4b3d000c5dd525df37da98057d3537dd656e" group-title="World TV",ABC 
+https://amg01438-amg01438c1-vizio-us-10865.playouts.now.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="CBS TV" tvg-name="CBS" tvg-logo="https://i.imgur.com/nki2HDQ.png" group-title="World TV",CBS 🇺🇸 
 
