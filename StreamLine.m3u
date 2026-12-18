@@ -189,7 +189,7 @@ http://alphaxpanel.com:80/hclenander@gmail.com/aha7rkNaPm/276726
 #EXTINF:-1 tvg-id="abcwabc.us"  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcTLO51KomS2QZAAW9lkQeDbFTB-xNQu6jDuLAeuPS0DycKoAJ7j" group-title="World TV", ABC 🇺🇸 
 
 #EXTINF:-1 tvg-chno="" cuid="" tvg-id="CBS.Streaming.SD.East.feed.us2" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/cbs-logo-white-us.png?raw=true" group-title="World TV" , CBS TV 🇺🇸 
-#EXTVLCOPT:http-referrer=https://tvnow.st/
+#EXTVLCOPT:http-referrer=https://tvnow.st
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 #EXTVLCOPT:network-caching=1000
 https://cache0.wonvt.st/live/0x8kufu0m609fs0hv3gqj/master.m3u8
