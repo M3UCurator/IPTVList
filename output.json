@@ -11,7 +11,7 @@
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-19T06:53:19Z"
+    "fetchedAt": "2026-12-19T12:58:17Z"
   },
   {
     "name": "Newslive SA",
@@ -25,7 +25,7 @@
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-19T06:53:22Z"
+    "fetchedAt": "2026-12-19T12:58:21Z"
   },
   {
     "name": "Newsroom Africa",
@@ -39,7 +39,7 @@
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-19T06:53:26Z"
+    "fetchedAt": "2026-12-19T12:58:24Z"
   },
   {
     "name": "BBC News",
@@ -53,7 +53,7 @@
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-19T06:53:29Z"
+    "fetchedAt": "2026-12-19T12:58:28Z"
   },
   {
     "name": "CNN",
@@ -61,13 +61,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "Gn_RrVu1fr8",
-    "url": "https://www.youtube.com/watch?v=Gn_RrVu1fr8",
+    "videoId": "INGt_93yIxc",
+    "url": "https://www.youtube.com/watch?v=INGt_93yIxc",
     "title": null,
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-19T06:53:33Z"
+    "fetchedAt": "2026-12-19T12:58:32Z"
   },
   {
     "name": "Al Jazeera English",
@@ -80,8 +80,8 @@
     "title": null,
     "thumbnail": null,
     "startedAt": null,
-    "viewers": 6668,
-    "fetchedAt": "2026-12-19T06:53:37Z"
+    "viewers": 6049,
+    "fetchedAt": "2026-12-19T12:58:35Z"
   },
   {
     "name": "DW News",
@@ -95,7 +95,7 @@
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-19T06:53:40Z"
+    "fetchedAt": "2026-12-19T12:58:39Z"
   },
   {
     "name": "Sky News",
@@ -103,13 +103,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "f2cNA8M6oos",
-    "url": "https://www.youtube.com/watch?v=f2cNA8M6oos",
-    "title": "Mornings with Jones & Melbourne | Saturday 19 December",
-    "thumbnail": "https://i.ytimg.com/vi/f2cNA8M6oos/maxresdefault.jpg?v=6b25339c",
-    "startedAt": null,
+    "videoId": "6xA-e1-Pmi8",
+    "url": "https://www.youtube.com/watch?v=6xA-e1-Pmi8",
+    "title": "The Wrap | Saturday 19 December 2026",
+    "thumbnail": "https://i.ytimg.com/vi/6xA-e1-Pmi8/maxresdefault.jpg?v=6b264d98",
+    "startedAt": "2026-12-19T22:00:00+00:00",
     "viewers": null,
-    "fetchedAt": "2026-12-19T06:53:43Z"
+    "fetchedAt": "2026-12-19T12:58:42Z"
   },
   {
     "name": "France 24 English",
@@ -117,13 +117,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "avS5VX-A9Hc",
-    "url": "https://www.youtube.com/watch?v=avS5VX-A9Hc",
+    "videoId": "Kpvp9CeeXVk",
+    "url": "https://www.youtube.com/watch?v=Kpvp9CeeXVk",
     "title": null,
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-19T06:53:47Z"
+    "fetchedAt": "2026-12-19T12:58:46Z"
   },
   {
     "name": "Reuters",
@@ -137,7 +137,7 @@
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-19T06:53:50Z"
+    "fetchedAt": "2026-12-19T12:58:50Z"
   },
   {
     "name": "The New York Times",
@@ -151,7 +151,7 @@
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-19T06:53:54Z"
+    "fetchedAt": "2026-12-19T12:58:53Z"
   },
   {
     "name": "Al Jazeera Mubasher",
@@ -159,12 +159,12 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "xaby-qXgoek",
-    "url": "https://www.youtube.com/watch?v=xaby-qXgoek",
-    "title": null,
-    "thumbnail": null,
+    "videoId": "_q3acegk-bA",
+    "url": "https://www.youtube.com/watch?v=_q3acegk-bA",
+    "title": "معارضة لإسرائيل تتقدم نحو الشيوخ الأمريكي",
+    "thumbnail": "https://i.ytimg.com/vi/_q3acegk-bA/sardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLBJZjvRpBuyq2klkiR32oBdzo7Zyg",
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-19T06:53:57Z"
+    "fetchedAt": "2026-12-19T12:58:57Z"
   }
 ]
