@@ -11,7 +11,7 @@
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-19T20:56:34Z"
+    "fetchedAt": "2026-12-19T23:46:59Z"
   },
   {
     "name": "Newslive SA",
@@ -19,13 +19,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "3mskUzXTnts",
-    "url": "https://www.youtube.com/watch?v=3mskUzXTnts",
+    "videoId": "RB8Hv64oMdo",
+    "url": "https://www.youtube.com/watch?v=RB8Hv64oMdo",
     "title": null,
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-19T20:56:38Z"
+    "fetchedAt": "2026-12-19T23:47:02Z"
   },
   {
     "name": "Newsroom Africa",
@@ -39,7 +39,7 @@
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-19T20:56:41Z"
+    "fetchedAt": "2026-12-19T23:47:05Z"
   },
   {
     "name": "BBC News",
@@ -53,7 +53,7 @@
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-19T20:56:45Z"
+    "fetchedAt": "2026-12-19T23:47:09Z"
   },
   {
     "name": "CNN",
@@ -61,13 +61,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "KCIfANQT4D8",
-    "url": "https://www.youtube.com/watch?v=KCIfANQT4D8",
+    "videoId": "ynejeXPWK6U",
+    "url": "https://www.youtube.com/watch?v=ynejeXPWK6U",
     "title": null,
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-19T20:56:48Z"
+    "fetchedAt": "2026-12-19T23:47:12Z"
   },
   {
     "name": "Al Jazeera English",
@@ -80,8 +80,8 @@
     "title": null,
     "thumbnail": null,
     "startedAt": null,
-    "viewers": 5501,
-    "fetchedAt": "2026-12-19T20:56:52Z"
+    "viewers": 4765,
+    "fetchedAt": "2026-12-19T23:47:16Z"
   },
   {
     "name": "DW News",
@@ -89,13 +89,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "NGzPHsquBU0",
-    "url": "https://www.youtube.com/watch?v=NGzPHsquBU0",
+    "videoId": "3DJG36VgRjc",
+    "url": "https://www.youtube.com/watch?v=3DJG36VgRjc",
     "title": null,
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-19T20:56:56Z"
+    "fetchedAt": "2026-12-19T23:47:19Z"
   },
   {
     "name": "Sky News",
@@ -103,13 +103,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "6xA-e1-Pmi8",
-    "url": "https://www.youtube.com/watch?v=6xA-e1-Pmi8",
-    "title": "The Wrap | Saturday 19 December 2026",
-    "thumbnail": "https://i.ytimg.com/vi/6xA-e1-Pmi8/maxresdefault.jpg?v=6b264d98",
-    "startedAt": "2026-12-19T22:00:00+00:00",
+    "videoId": "O9bYoiaQ_CU",
+    "url": "https://www.youtube.com/watch?v=O9bYoiaQ_CU",
+    "title": "Mornings | Sunday 20 December 2026",
+    "thumbnail": "https://i.ytimg.com/vi/O9bYoiaQ_CU/maxresdefault.jpg?v=6b265d91",
+    "startedAt": "2026-12-20T06:00:00+00:00",
     "viewers": null,
-    "fetchedAt": "2026-12-19T20:56:59Z"
+    "fetchedAt": "2026-12-19T23:47:23Z"
   },
   {
     "name": "France 24 English",
@@ -117,13 +117,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "BTI4TV_qDUQ",
-    "url": "https://www.youtube.com/watch?v=BTI4TV_qDUQ",
+    "videoId": "c4D_-u_WTvk",
+    "url": "https://www.youtube.com/watch?v=c4D_-u_WTvk",
     "title": null,
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-19T20:57:03Z"
+    "fetchedAt": "2026-12-19T23:47:26Z"
   },
   {
     "name": "Reuters",
@@ -137,7 +137,7 @@
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-19T20:57:06Z"
+    "fetchedAt": "2026-12-19T23:47:30Z"
   },
   {
     "name": "The New York Times",
@@ -151,7 +151,7 @@
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-19T20:57:10Z"
+    "fetchedAt": "2026-12-19T23:47:33Z"
   },
   {
     "name": "Al Jazeera Mubasher",
@@ -165,6 +165,6 @@
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-19T20:57:13Z"
+    "fetchedAt": "2026-12-19T23:47:37Z"
   }
 ]
