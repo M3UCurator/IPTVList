@@ -5,13 +5,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "NLytYOa3sRQ",
-    "url": "https://www.youtube.com/watch?v=NLytYOa3sRQ",
+    "videoId": "9r7-N6GuvcA",
+    "url": "https://www.youtube.com/watch?v=9r7-N6GuvcA",
     "title": null,
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-19T12:58:17Z"
+    "fetchedAt": "2026-12-19T17:30:37Z"
   },
   {
     "name": "Newslive SA",
@@ -25,7 +25,7 @@
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-19T12:58:21Z"
+    "fetchedAt": "2026-12-19T17:30:41Z"
   },
   {
     "name": "Newsroom Africa",
@@ -39,7 +39,7 @@
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-19T12:58:24Z"
+    "fetchedAt": "2026-12-19T17:30:44Z"
   },
   {
     "name": "BBC News",
@@ -47,13 +47,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "u-XwCGwmcYQ",
-    "url": "https://www.youtube.com/watch?v=u-XwCGwmcYQ",
+    "videoId": "yNhDayXdM4Q",
+    "url": "https://www.youtube.com/watch?v=yNhDayXdM4Q",
     "title": null,
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-19T12:58:28Z"
+    "fetchedAt": "2026-12-19T17:30:48Z"
   },
   {
     "name": "CNN",
@@ -61,13 +61,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "INGt_93yIxc",
-    "url": "https://www.youtube.com/watch?v=INGt_93yIxc",
+    "videoId": "2OVojPfQjuU",
+    "url": "https://www.youtube.com/watch?v=2OVojPfQjuU",
     "title": null,
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-19T12:58:32Z"
+    "fetchedAt": "2026-12-19T17:30:52Z"
   },
   {
     "name": "Al Jazeera English",
@@ -80,8 +80,8 @@
     "title": null,
     "thumbnail": null,
     "startedAt": null,
-    "viewers": 6049,
-    "fetchedAt": "2026-12-19T12:58:35Z"
+    "viewers": 8210,
+    "fetchedAt": "2026-12-19T17:30:55Z"
   },
   {
     "name": "DW News",
@@ -89,13 +89,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "NjF8jNsuCS8",
-    "url": "https://www.youtube.com/watch?v=NjF8jNsuCS8",
+    "videoId": "5vacPEWuidM",
+    "url": "https://www.youtube.com/watch?v=5vacPEWuidM",
     "title": null,
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-19T12:58:39Z"
+    "fetchedAt": "2026-12-19T17:30:59Z"
   },
   {
     "name": "Sky News",
@@ -103,13 +103,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "6xA-e1-Pmi8",
-    "url": "https://www.youtube.com/watch?v=6xA-e1-Pmi8",
-    "title": "The Wrap | Saturday 19 December 2026",
-    "thumbnail": "https://i.ytimg.com/vi/6xA-e1-Pmi8/maxresdefault.jpg?v=6b264d98",
-    "startedAt": "2026-12-19T22:00:00+00:00",
-    "viewers": null,
-    "fetchedAt": "2026-12-19T12:58:42Z"
+    "videoId": "siU-aSSqtJk",
+    "url": "https://www.youtube.com/watch?v=siU-aSSqtJk",
+    "title": null,
+    "thumbnail": null,
+    "startedAt": null,
+    "viewers": 382,
+    "fetchedAt": "2026-12-19T17:31:02Z"
   },
   {
     "name": "France 24 English",
@@ -117,13 +117,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "Kpvp9CeeXVk",
-    "url": "https://www.youtube.com/watch?v=Kpvp9CeeXVk",
+    "videoId": "BTI4TV_qDUQ",
+    "url": "https://www.youtube.com/watch?v=BTI4TV_qDUQ",
     "title": null,
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-19T12:58:46Z"
+    "fetchedAt": "2026-12-19T17:31:06Z"
   },
   {
     "name": "Reuters",
@@ -131,13 +131,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "QnhH19LcDSw",
-    "url": "https://www.youtube.com/watch?v=QnhH19LcDSw",
+    "videoId": "O-fKK2aVkPk",
+    "url": "https://www.youtube.com/watch?v=O-fKK2aVkPk",
     "title": null,
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-19T12:58:50Z"
+    "fetchedAt": "2026-12-19T17:31:10Z"
   },
   {
     "name": "The New York Times",
@@ -151,7 +151,7 @@
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-19T12:58:53Z"
+    "fetchedAt": "2026-12-19T17:31:13Z"
   },
   {
     "name": "Al Jazeera Mubasher",
@@ -159,12 +159,12 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "_q3acegk-bA",
-    "url": "https://www.youtube.com/watch?v=_q3acegk-bA",
-    "title": "معارضة لإسرائيل تتقدم نحو الشيوخ الأمريكي",
-    "thumbnail": "https://i.ytimg.com/vi/_q3acegk-bA/sardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLBJZjvRpBuyq2klkiR32oBdzo7Zyg",
+    "videoId": "xaby-qXgoek",
+    "url": "https://www.youtube.com/watch?v=xaby-qXgoek",
+    "title": null,
+    "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-19T12:58:57Z"
+    "fetchedAt": "2026-12-19T17:31:16Z"
   }
 ]
