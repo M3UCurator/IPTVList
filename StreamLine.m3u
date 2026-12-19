@@ -347,7 +347,7 @@ https://a-cdn.klowdtv.com/live1/smc_720p/playlist.m3u8
 https://fuel-streaming-prod01.fuelmedia.io/v1/sem/e48409e7-672d-42f2-b5e0-ebb6744b0425.m3u8
 
 #EXTINF:-1 tvg-chno="" tvg-id="WNBC-DT.us_locals1" tvg-name="NBC" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10991_dark_360w_270h.png" group-title="World TV", NBC
-#EXTVLCOPT:http-referrer=https://tvnow.st/
+#EXTVLCOPT:http-referrer=https://tvnow.st
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://cache0.wonvt.st/live/108kde90atgxpe1b70g4o/master.m3u8
 
@@ -705,7 +705,7 @@ https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1313540
 https://andro.evrenesoglu101.click/checklist/androstreamlivebs1.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/Vtk2cGI.png" group-title="Sports Mix", beIN Sports 1  🇶🇦 (footballii)
-#EXTVLCOPT:http-referrer=https://balance.footballii.ir/
+#EXTVLCOPT:http-referrer=https://balance.footballii.ir
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://balance.footballii.ir/hls2/bein1.m3u8
 
@@ -725,24 +725,24 @@ http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/89342.ts
 #EXTINF:-1 tvg-id=""  tvg-logo="https://logodownload.org/wp-content/uploads/2021/05/cbs-sports-logo-0.png" group-title="Sports Mix", CBS Sports 🇺🇸
 
 #EXTINF:-1 tvg-chno="" tvg-id="CBS.Sports.Network.HD.us2" tvg-name="CBS Sports Network" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s16365_dark_360w_270h.png" group-title="Sports Mix - Fast",CBS Sports Network 🇺🇸 (tvnow.st)
-#EXTVLCOPT:http-referrer=https://tvnow.st/
+#EXTVLCOPT:http-referrer=https://tvnow.st
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://cache0.wonvt.st/live/1ht5wwv045ffdr1yt1h5m/master.m3u8
 
 #EXTINF:-1 tvg-chno="" tvg-id="NBC.Sports.Bay.Area.HD.us2" tvg-name="NBC Sports Bay Area" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s63138_dark_360w_270h.png" group-title="Sports Mix",NBC Sports Bay Area 🇺🇸 (tvnow.st)
-#EXTVLCOPT:http-referrer=https://tvnow.st/
+#EXTVLCOPT:http-referrer=https://tvnow.st
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://cache0.wonvt.st/live/1l1gsxk1pvtxv00kuywhx/master.m3u8
 
 #EXTINF:-1 tvg-chno="" tvg-id="NBC.Sports.Boston.HD.us2" tvg-name="NBC Sports Boston" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s49198_dark_360w_270h.png" group-title="Sports Mix",NBC Sports Boston 🇺🇸 (tvnow.st)
-#EXTVLCOPT:http-referrer=https://tvnow.st/
+#EXTVLCOPT:http-referrer=https://tvnow.st
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://cache0.wonvt.st/live/0fpm15a0k4ux2g1tx7fhe/master.m3u8
 
 #EXTINF:-1 tvg-id="nbcsportsboston.us"  tvg-logo="http://pirostv.lat:8080/images/LEIDO0TYILZMib3QdPsaSFbiaIDatwRiEYgBK07TGBgyip0J5fcRsxIyJ-TJ_zS70_3nwC4cLFixRzexZHu2WhJyo08_vwPKSn24ouQuDeg.jpg" group-title="Sports Mix", NBC Sports Boston 
 
 #EXTINF:-1 tvg-chno="" tvg-id="NBC.Sports.California.SAT.us2" tvg-name="NBC Sports California" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s45540_dark_360w_270h.png" group-title="Sports Mix",NBC Sports California 🇺🇸 (tvnow.st)
-#EXTVLCOPT:http-referrer=https://tvnow.st/
+#EXTVLCOPT:http-referrer=https://tvnow.st
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://cache0.wonvt.st/live/0iexaqu0xs8ukv01awmpa/master.m3u8
 
