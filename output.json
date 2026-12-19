@@ -11,7 +11,7 @@
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-19T01:30:12Z"
+    "fetchedAt": "2026-12-19T06:53:19Z"
   },
   {
     "name": "Newslive SA",
@@ -25,7 +25,7 @@
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-19T01:30:16Z"
+    "fetchedAt": "2026-12-19T06:53:22Z"
   },
   {
     "name": "Newsroom Africa",
@@ -33,13 +33,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "y9iUap1bv1Y",
-    "url": "https://www.youtube.com/watch?v=y9iUap1bv1Y",
+    "videoId": "oo9eq0UoaDw",
+    "url": "https://www.youtube.com/watch?v=oo9eq0UoaDw",
     "title": null,
     "thumbnail": null,
     "startedAt": null,
-    "viewers": 1,
-    "fetchedAt": "2026-12-19T01:30:19Z"
+    "viewers": null,
+    "fetchedAt": "2026-12-19T06:53:26Z"
   },
   {
     "name": "BBC News",
@@ -47,13 +47,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "-NabWfv-VdA",
-    "url": "https://www.youtube.com/watch?v=-NabWfv-VdA",
+    "videoId": "u-XwCGwmcYQ",
+    "url": "https://www.youtube.com/watch?v=u-XwCGwmcYQ",
     "title": null,
     "thumbnail": null,
     "startedAt": null,
-    "viewers": 123,
-    "fetchedAt": "2026-12-19T01:30:23Z"
+    "viewers": null,
+    "fetchedAt": "2026-12-19T06:53:29Z"
   },
   {
     "name": "CNN",
@@ -61,13 +61,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "XmSv1D4y4z4",
-    "url": "https://www.youtube.com/watch?v=XmSv1D4y4z4",
+    "videoId": "Gn_RrVu1fr8",
+    "url": "https://www.youtube.com/watch?v=Gn_RrVu1fr8",
     "title": null,
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-19T01:30:26Z"
+    "fetchedAt": "2026-12-19T06:53:33Z"
   },
   {
     "name": "Al Jazeera English",
@@ -80,8 +80,8 @@
     "title": null,
     "thumbnail": null,
     "startedAt": null,
-    "viewers": 4284,
-    "fetchedAt": "2026-12-19T01:30:30Z"
+    "viewers": 6668,
+    "fetchedAt": "2026-12-19T06:53:37Z"
   },
   {
     "name": "DW News",
@@ -89,13 +89,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "umO4BhugTqk",
-    "url": "https://www.youtube.com/watch?v=umO4BhugTqk",
+    "videoId": "NjF8jNsuCS8",
+    "url": "https://www.youtube.com/watch?v=NjF8jNsuCS8",
     "title": null,
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-19T01:30:33Z"
+    "fetchedAt": "2026-12-19T06:53:40Z"
   },
   {
     "name": "Sky News",
@@ -107,9 +107,9 @@
     "url": "https://www.youtube.com/watch?v=f2cNA8M6oos",
     "title": "Mornings with Jones & Melbourne | Saturday 19 December",
     "thumbnail": "https://i.ytimg.com/vi/f2cNA8M6oos/maxresdefault.jpg?v=6b25339c",
-    "startedAt": "2026-12-19T06:00:00+00:00",
+    "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-19T01:30:37Z"
+    "fetchedAt": "2026-12-19T06:53:43Z"
   },
   {
     "name": "France 24 English",
@@ -123,7 +123,7 @@
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-19T01:30:40Z"
+    "fetchedAt": "2026-12-19T06:53:47Z"
   },
   {
     "name": "Reuters",
@@ -131,13 +131,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "K_EcmPpjzEs",
-    "url": "https://www.youtube.com/watch?v=K_EcmPpjzEs",
+    "videoId": "QnhH19LcDSw",
+    "url": "https://www.youtube.com/watch?v=QnhH19LcDSw",
     "title": null,
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-19T01:30:44Z"
+    "fetchedAt": "2026-12-19T06:53:50Z"
   },
   {
     "name": "The New York Times",
@@ -151,7 +151,7 @@
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-19T01:30:48Z"
+    "fetchedAt": "2026-12-19T06:53:54Z"
   },
   {
     "name": "Al Jazeera Mubasher",
@@ -159,12 +159,12 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "_q3acegk-bA",
-    "url": "https://www.youtube.com/watch?v=_q3acegk-bA",
+    "videoId": "xaby-qXgoek",
+    "url": "https://www.youtube.com/watch?v=xaby-qXgoek",
     "title": null,
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-19T01:30:51Z"
+    "fetchedAt": "2026-12-19T06:53:57Z"
   }
 ]
