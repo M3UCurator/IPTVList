@@ -3,7 +3,7 @@
 https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
 # ===== ZA =====
 #EXTINF:-1 tvg-chno="001" tvg-id="SABC.1.HD.za" tvg-logo="https://admango.cdn.mangomolo.com/analytics/uploads/194/668476eab3.jpg" group-title="ZA", SABC 1 🇿🇦 (mangomolo)
-https://sabconeta.cdn.mangolo.com/sabc1/smil:sabc1.stream.smil/chunklist_b1600000_t64NzIwcA==.m3u8
+https://sabconeta.cdn.mangomolo.com/sabc1/smil:sabc1.stream.smil/chunklist_b1600000_t64NzIwcA==.m3u8
 
 #EXTINF:-1 tvg-chno="002" tvg-id="SABC.2.HD.za" tvg-logo="https://admango.cdn.mangomolo.com/analytics/uploads/194/668477370e.jpg" group-title="ZA", SABC 2 🇿🇦 (mangomolo)
 https://sabctwota.cdn.mangomolo.com/sabc2/smil:sabc2.stream.smil/chunklist_b1600000_t64NzIwcA==.m3u8
