@@ -11,7 +11,7 @@
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-21T09:31:06Z"
+    "fetchedAt": "2026-12-21T19:41:07Z"
   },
   {
     "name": "Newslive SA",
@@ -19,13 +19,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "4N54nv4OmSk",
-    "url": "https://www.youtube.com/watch?v=4N54nv4OmSk",
+    "videoId": "SpIoqg3czjE",
+    "url": "https://www.youtube.com/watch?v=SpIoqg3czjE",
     "title": null,
     "thumbnail": null,
     "startedAt": null,
-    "viewers": 53,
-    "fetchedAt": "2026-12-21T09:31:10Z"
+    "viewers": null,
+    "fetchedAt": "2026-12-21T19:41:11Z"
   },
   {
     "name": "Newsroom Africa",
@@ -39,7 +39,7 @@
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-21T09:31:13Z"
+    "fetchedAt": "2026-12-21T19:41:14Z"
   },
   {
     "name": "BBC News",
@@ -47,13 +47,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "-NabWfv-VdA",
-    "url": "https://www.youtube.com/watch?v=-NabWfv-VdA",
+    "videoId": "EACITtxkvlw",
+    "url": "https://www.youtube.com/watch?v=EACITtxkvlw",
     "title": null,
     "thumbnail": null,
     "startedAt": null,
-    "viewers": 96,
-    "fetchedAt": "2026-12-21T09:31:17Z"
+    "viewers": null,
+    "fetchedAt": "2026-12-21T19:41:18Z"
   },
   {
     "name": "CNN",
@@ -64,10 +64,10 @@
     "videoId": "MrECjcXd_NM",
     "url": "https://www.youtube.com/watch?v=MrECjcXd_NM",
     "title": "Live: SpaceX attempts to launch & catch Starship",
-    "thumbnail": "https://i.ytimg.com/vi/MrECjcXd_NM/maxresdefault.jpg",
+    "thumbnail": "https://i.ytimg.com/vi/MrECjcXd_NM/maxresdefault.jpg?v=6b295528",
     "startedAt": "2026-12-21T21:00:00+00:00",
     "viewers": null,
-    "fetchedAt": "2026-12-21T09:31:20Z"
+    "fetchedAt": "2026-12-21T19:41:22Z"
   },
   {
     "name": "Al Jazeera English",
@@ -80,8 +80,8 @@
     "title": null,
     "thumbnail": null,
     "startedAt": null,
-    "viewers": 8076,
-    "fetchedAt": "2026-12-21T09:31:24Z"
+    "viewers": 8869,
+    "fetchedAt": "2026-12-21T19:41:26Z"
   },
   {
     "name": "DW News",
@@ -89,13 +89,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "FR7Fv74lxvQ",
-    "url": "https://www.youtube.com/watch?v=FR7Fv74lxvQ",
+    "videoId": "Zl8MSMmZNZw",
+    "url": "https://www.youtube.com/watch?v=Zl8MSMmZNZw",
     "title": null,
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-21T09:31:27Z"
+    "fetchedAt": "2026-12-21T19:41:30Z"
   },
   {
     "name": "Sky News",
@@ -103,13 +103,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "gcZrNJfKX2g",
-    "url": "https://www.youtube.com/watch?v=gcZrNJfKX2g",
-    "title": null,
-    "thumbnail": null,
-    "startedAt": null,
-    "viewers": 372,
-    "fetchedAt": "2026-12-21T09:31:31Z"
+    "videoId": "SwvPICcV-qI",
+    "url": "https://www.youtube.com/watch?v=SwvPICcV-qI",
+    "title": "SpaceX starship launch set to attempt world first 'double catch'",
+    "thumbnail": "https://i.ytimg.com/vi/SwvPICcV-qI/maxresdefault.jpg?v=6b295e67",
+    "startedAt": "2026-12-21T20:30:00+00:00",
+    "viewers": null,
+    "fetchedAt": "2026-12-21T19:41:34Z"
   },
   {
     "name": "France 24 English",
@@ -117,13 +117,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "avS5VX-A9Hc",
-    "url": "https://www.youtube.com/watch?v=avS5VX-A9Hc",
+    "videoId": "mx7QT970MkE",
+    "url": "https://www.youtube.com/watch?v=mx7QT970MkE",
     "title": null,
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-21T09:31:34Z"
+    "fetchedAt": "2026-12-21T19:41:38Z"
   },
   {
     "name": "Reuters",
@@ -131,13 +131,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "88KCQxzUtKU",
-    "url": "https://www.youtube.com/watch?v=88KCQxzUtKU",
+    "videoId": "7GixCmSp0j0",
+    "url": "https://www.youtube.com/watch?v=7GixCmSp0j0",
     "title": null,
     "thumbnail": null,
     "startedAt": null,
-    "viewers": null,
-    "fetchedAt": "2026-12-21T09:31:38Z"
+    "viewers": 7,
+    "fetchedAt": "2026-12-21T19:41:42Z"
   },
   {
     "name": "The New York Times",
@@ -151,7 +151,7 @@
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-21T09:31:41Z"
+    "fetchedAt": "2026-12-21T19:41:45Z"
   },
   {
     "name": "Al Jazeera Mubasher",
@@ -165,6 +165,6 @@
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-21T09:31:45Z"
+    "fetchedAt": "2026-12-21T19:41:49Z"
   }
 ]
