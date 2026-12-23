@@ -25,6 +25,7 @@ beinsports.us
 beINSports1Turk.tr@SD
 beINSports3.qa
 BEKSports.us@West
+Cartoonito.uk@SD
 CBC.News.Network.HD.ca2
 CBS TV
 CBS.News.National.Stream.us2
@@ -40,6 +41,7 @@ Court.TV.us2
 Create.us
 Crime & Justice
 Crime360.us
+DiscoveryChannel.uk@UK
 Disney.Junior.HD.us2
 Disney.XD.us2
 DW.English.de
@@ -53,10 +55,20 @@ Fox.us
 FoxSportsNews.au
 foxwnyw.us
 FRANCE.24.HD.uk
+Freeform.us@East
+FreeTVMovies10Stars.il@SD
+FreeTVMoviesAction.il@SD
+FreeTVMoviesComedy.il@SD
+FreeTVMoviesDrama.il@SD
+FreeTVMoviesFamily.il@SD
 FreeTVMoviesFeelGood.il@SD
+FreeTVMoviesHorror.il@SD
+FreeTVMoviesRomantic.il@SD
+FreeTVMoviesThriller.il@SD
 FTFSports.us@SD
 FuboSportsNetwork.us@HD
 FuboSportsNetwork.us@SD
+FunBoxUHD.nl@SD
 Game.Show.Network.HD.us2
 GameShowCentral.us@SD
 geFast.br@SD
@@ -82,6 +94,7 @@ MovieSphere.us@AU
 MovieSphere.us@UK
 MovieSphere.us@US
 MovieSphereGold.us@WFXT
+MoviesThriller.sa@SD
 NBC News NOW
 NBC.Comedy.Vault.us2
 NBC.East.Stream.us2
@@ -96,6 +109,13 @@ NBCSportsNOW.us@SD
 nbcsportsphiladelphia.us
 NHKWorldJapan.jp
 Nickelodeon.HD.us2
+NickJr.us@East
+OSNFamily.ae@SD
+OSNMoviesAction.ae@SD
+OSNMoviesHollywood.ae@SD
+OSNSeriesPrime.ae@SD
+OSNShowcase.ae@SD
+OSNShowcaseClassics.ae@SD
 PBS.Kids.Stream.us2
 plex.tv.beIN.SPORTS.XTRA.plex
 plex.tv.Bounce.XL.plex
@@ -118,9 +138,13 @@ SABC.Lehae.za
 SABC.News.za
 SABC.Sport.za
 Scripps News
+Showtime2.us@East
 Sky.News.HD.uk
+SkyCinemaComedy.it@SD
+SkyCinemaDrama.it@SD
 SkySp.PL.HD.uk
 Sony One Comedy HITS
+SonyMovies.us@SD
 Sportitalia.it@SD
 StarMoviesMiddleEast.ae@SD
 Telesur.ve@EnglishHD
@@ -128,6 +152,8 @@ TennisChannel.us@Plus2
 TennisChannel.us@SD
 TGJunior.us@SD
 TheJamieOliverChannel.us
+TheMovieChannel.us@East
+TLC.us@East
 TNTSports1.uk@SD
 TNTSports2.uk@SD
 TNTSports3.uk@SD
@@ -138,6 +164,7 @@ TVO.ca2
 TyCSports.ar@SD
 US700010XK
 USA.Network.HD.us2
+wedotvBigStories.ch@INT
 WildEarth.za
 Wion.in
 WNBC-DT.us_locals1
