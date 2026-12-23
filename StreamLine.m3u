@@ -229,19 +229,19 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-fox11losangelesktt
 
 #EXTINF:-1 tvg-id="foxwnyw.us"  tvg-logo="http://pirostv.lat:8080/images/LEIDO0TYILZMib3QdPsaSAFGN1q83WZ77m3-laKosmZjdaDnXhkk5Ksg-fTPxxZGA-E3KSei1gXNc_satVW_gnK1RbENg1-43RjN3fT_gis.jpg" group-title="World TV", Fox NY 
 
-#EXTINF:-1 tvg-chno="" tvg-id="Knowledge.Network.ca2" tvg-logo="https://i.imgur.com/VfofmZZ.png" group-title="World TV", Knowledge Network 🇺🇸 (cloudfront)
+#EXTINF:-1 tvg-chno="" tvg-id="Knowledge.Network.ca2" tvg-logo="https://i.imgur.com/VfofmZZ.png" group-title="Documentary", Knowledge Network 🇺🇸 (cloudfront)
 https://d1wal6k3d7ssin.cloudfront.net/out/v1/ea91db0906c847a4931b46a9ec36e77b/index.m3u8
 
-#EXTINF:-1 tvg-chno="" tvg-id="" tvg-logo="https://i.imgur.com/isRfHYZ.png" group-title="World TV", Entrepreneur TV 🇺🇸 (wurl)
+#EXTINF:-1 tvg-chno="" tvg-id="" tvg-logo="https://i.imgur.com/isRfHYZ.png" group-title="Documentary", Entrepreneur TV 🇺🇸 (wurl)
 https://cineverse-entrepreneurtv-entrepreneurtv-1-us.ono.wurl.tv/playlist.m3u8
 
-#EXTINF:-1 tvg-chno="" tvg-id="plex.tv.Get.Factual.plex" tvg-logo="https://i.imgur.com/4oVcjLd.png" group-title="World TV", Get Factual (cloudfront)
+#EXTINF:-1 tvg-chno="" tvg-id="plex.tv.Get.Factual.plex" tvg-logo="https://i.imgur.com/4oVcjLd.png" group-title="Documentary", Get Factual (cloudfront)
 https://d1nhni5l2n8hjt.cloudfront.net/gf.m3u8
 
-#EXTINF:-1 tvg-id="Create.us" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/43/Create_TV_2006.svg/revision/latest?cb=20240205233457"  group-title="World TV", PBS Create 🇺🇸 (pbs)
+#EXTINF:-1 tvg-id="Create.us" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/43/Create_TV_2006.svg/revision/latest?cb=20240205233457" group-title="Documentary", PBS Create 🇺🇸 (pbs)
 https://create.lls.pbs.org/index.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="World TV" ,Curiosity NOW 🇩🇪 (wurl)
+#EXTINF:-1 tvg-id="" group-title="Documentary",Curiosity NOW 🇩🇪 (wurl)
 https://eafbca58.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/U2VsZWN0VFZfQ3VyaW9zaXR5Tk9XVVNfSExT/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/IdGNIoB.png" group-title="World TV", Home.Made.Nation 🇺🇸 (wurl)
@@ -417,11 +417,16 @@ https://a57e9c69976649b582a8d7604c00e69a.mediatailor.us-east-1.amazonaws.com/v1/
 
 # ===== Eductional =====
 
-#EXTINF:-1 tvg-id="History Hunters" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/history_hunters.png" group-title="Educational",History Hunters
+#EXTINF:-1 tvg-id="History Hunters" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/history_hunters.png" group-title="Documentary",History Hunters
 https://amg00841-amg00841c7-rakuten-uk-2820.playouts.now.amagi.tv/playlist/amg00841-aeemeafast-historyhuntersrakuten-rakutenuk/playlist.m3u8
 
-#EXTINF:-1 tvg-id="History2.cz@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/history2.png" group-title="Educational",History2
+#EXTINF:-1 tvg-id="History2.cz@SD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/history2.png" group-title="Documentary",History2
 http://88.212.15.50/live/test_h2/playlist.m3u8
+
+#EXTINF:-1 tvg-id="wedotvBigStories.ch@INT" tvg-logo="https://i.imgur.com/6uB2U0y.png" group-title="Documentary",wedotv Big Stories (1080p)
+https://amg00735-videosolutionsa-wedobigdocs-ono-0urlz.amagi.tv/playlist/amg00735-videosolutionsa-wedobigdocs-ono/playlist.m3u8
+
+
 # ===== Movies =====
 
 #EXTINF:-1 tvg-id="TheMovieChannel.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/The_Movie_Channel.svg/960px-The_Movie_Channel.svg.png" group-title="Movies",The Movie Channel (720p)
