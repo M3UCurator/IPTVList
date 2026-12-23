@@ -167,6 +167,8 @@ https://mblenmain01.telesur.ultrabase.net/mblivev3/hd/playlist.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_one/live.livx/playlist.m3u8
 
 
+
+
 #EXTINF:-1 tvg-chno="" tvg-id="BBC.Two.HD.uk" tvg-name="BBC 2" tvg-logo="https://github.com/iprtl/tv-logos/blob/main/countries/united-kingdom/bbc-two-uk.png?raw=true" group-title="World TV", BBC 2 🇬🇧 (n-5-1.eu.cdn-redge)
 #http://18d3f41f.cbilant.com/iptv/AL5DDQ6V95N4M8/19177/index.m3u8
 #http://alphaxpanel.com:80/hclenander@gmail.com/aha7rkNaPm/276750
@@ -179,20 +181,24 @@ http://alphaxpanel.com:80/hclenander@gmail.com/aha7rkNaPm/276749
 #EXTINF:-1 tvg-chno="" cuid=""  tvg-id="ITV1.HD.uk"  tvg-logo="https://github.com/iprtl/tv-logos/blob/main/countries/united-kingdom/itv-1-uk.png?raw=true" group-title="World TV", ITV 🇬🇧 ((alphaxpanel)
 #http://18d3f41f.cbilant.com/iptv/AL5DDQ6V95N4M8/19185/index.m3u8
 #http://176.65.153.4:4007/play/a073/index.m3u8
-http://alphaxpanel.com:80/hclenander@gmail.com/aha7rkNaPm/276746
+#http://alphaxpanel.com:80/hclenander@gmail.com/aha7rkNaPm/276746
+http://85.237.89.70:9590/uk-s/ITV-1/index.m3u8
 
 #EXTINF:-1 tvg-chno="" cuid="" tvg-id="ITV2.HD.uk" tvg-logo="https://github.com/iprtl/tv-logos/blob/main/countries/united-kingdom/itv-2-uk.png?raw=true" group-title="World TV",ITV 2 🇬🇧 (alphaxpanel)
 #http://18d3f41f.cbilant.com/iptv/AL5DDQ6V95N4M8/19186/index.m3u8
-http://alphaxpanel.com:80/hclenander@gmail.com/aha7rkNaPm/276734
+#http://alphaxpanel.com:80/hclenander@gmail.com/aha7rkNaPm/276734
+http://85.237.89.70:9590/uk-s/ITV-2/index.m3u8
 
 #EXTINF:-1 tvg-chno="" cuid="" tvg-id="ITV3.HD.uk" tvg-logo="https://github.com/iprtl/tv-logos/blob/main/countries/united-kingdom/itv-3-uk.png?raw=true" group-title="World TV",ITV 3 🇬🇧 (alphaxpanel)
 #http://hdlocal.de:8080/eurotv/jyrDCMeEZchhnvsWWS2211/11181
 #http://81.137.213.119:4201/bysid/8294
-http://alphaxpanel.com:80/hclenander@gmail.com/aha7rkNaPm/276730
+#http://alphaxpanel.com:80/hclenander@gmail.com/aha7rkNaPm/276730
+http://85.237.89.70:9590/uk-s/ITV-3/index.m3u8
 
 #EXTINF:-1 tvg-chno="" cuid="" tvg-id="ITV4.HD.uk" tvg-logo="https://github.com/iprtl/tv-logos/blob/main/countries/united-kingdom/itv-4-uk.png?raw=true" group-title="World TV",ITV 4 🇬🇧 (alphaxpanel)
 #http://hdlocal.de:8080/eurotv/jyrDCMeEZchhnvsWWS2211/1118
-http://alphaxpanel.com:80/hclenander@gmail.com/aha7rkNaPm/276726
+#http://alphaxpanel.com:80/hclenander@gmail.com/aha7rkNaPm/276726
+http://85.237.89.70:9590/uk-s/ITV-4/index.m3u8
 
 # ===== World TV =====
 #EXTINF:-1 tvg-id="abcwabc.us"  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcTLO51KomS2QZAAW9lkQeDbFTB-xNQu6jDuLAeuPS0DycKoAJ7j" group-title="World TV", ABC 🇺🇸 
@@ -215,7 +221,8 @@ http://4.30.180.36:8420/cbs/index.m3u8?token=test
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://4.30.180.36:8420/usa/index.m3u8?token=test
 
-#EXTINF:-1 tvg-id="" tvg-logo="http://pirostv.lat:8080/images/c0c6a843b787e3af887c5e61f5a16d3f.png" group-title="World TV", USA Network 🇺🇸 
+#EXTINF:-1 tvg-id="USA.Network.HD.us2" tvg-name="USA Network" tvg-logo="http://pirostv.lat:8080/images/c0c6a843b787e3af887c5e61f5a16d3f.png" group-title="World TV", USA Network 🇺🇸 
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf63/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjYzOjE3OTgwMzg2MDYyNzA6Y2RubGl2ZXR2LnR2OmE1ODQ0YTI5ZjlmMTY5NzkuOWVkMzY5MjViMTkxYTFhNWMwOWZkZjM1NTk2YTZkYjE5YWEwOTIyMGY1OWYzOTE5ZjhhZjI3OGQwODMyNzdiMA
 
 
 #EXTINF:-1 tvg-chno="" tvg-id="" tvg-logo="http://epg.one/img/2342.png" group-title="World TV", USA Network 🇺🇸 (kazmazpaz)
