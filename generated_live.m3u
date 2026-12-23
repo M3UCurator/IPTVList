@@ -1,34 +1,34 @@
 #EXTM3U
 
 #EXTINF:-1 tvg-name="SABC Digital News" group-title="News",SABC Digital News
-https://www.youtube.com/watch?v=Jvw8GZsxahM
+https://www.youtube.com/watch?v=u4zGDnJiBMU
 
 #EXTINF:-1 tvg-name="Newslive SA" group-title="News",Newslive SA
 https://www.youtube.com/watch?v=4r5jOcl7ZEM
 
 #EXTINF:-1 tvg-name="Newsroom Africa" group-title="News",Newsroom Africa
-https://www.youtube.com/watch?v=Mpq5TbWjxKQ
+https://www.youtube.com/watch?v=nGGQeK3e-_Q
 
 #EXTINF:-1 tvg-name="BBC News" group-title="News",BBC News
-https://www.youtube.com/watch?v=gmZyQy5P3Jk
+https://www.youtube.com/watch?v=7y-HY0m0lAc
 
 #EXTINF:-1 tvg-name="CNN" group-title="News",CNN
-https://www.youtube.com/watch?v=i1bIghk3P-M
+https://www.youtube.com/watch?v=GotlA1KKWoo
 
 #EXTINF:-1 tvg-name="Al Jazeera English" group-title="News",Al Jazeera English
 https://www.youtube.com/watch?v=uYYEdysCejw
 
 #EXTINF:-1 tvg-name="DW News" group-title="News",DW News
-https://www.youtube.com/watch?v=DuhWuDAOCxQ
+https://www.youtube.com/watch?v=9h9coLvtEUc
 
 #EXTINF:-1 tvg-name="Sky News" group-title="News",Sky News
-https://www.youtube.com/watch?v=LGkn-u0CdNE
-
-#EXTINF:-1 tvg-name="France 24 English" group-title="News",France 24 English
 https://www.youtube.com/watch?v=i1bIghk3P-M
 
+#EXTINF:-1 tvg-name="France 24 English" group-title="News",France 24 English
+https://www.youtube.com/watch?v=HvZt-nh9sGg
+
 #EXTINF:-1 tvg-name="Reuters" group-title="News",Reuters
-https://www.youtube.com/watch?v=I46lLkXXd2k
+https://www.youtube.com/watch?v=_ZyNgX0VBMk
 
 #EXTINF:-1 tvg-name="The New York Times" group-title="News",The New York Times
 https://www.youtube.com/watch?v=zWeT91uH7LI
