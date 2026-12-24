@@ -2,86 +2,86 @@
   {
     "name": "SABC Digital News",
     "group": "News",
-    "source": "youtube",
+    "source": null,
     "source_id": null,
-    "live": true,
-    "videoId": "_u9jvqD2AvQ",
-    "url": "https://www.youtube.com/watch?v=_u9jvqD2AvQ",
+    "live": false,
+    "videoId": null,
+    "url": null,
     "title": null,
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-24T08:23:21Z"
+    "fetchedAt": "2026-12-24T15:52:21Z"
   },
   {
     "name": "Newslive SA",
     "group": "News",
-    "source": "youtube",
+    "source": null,
     "source_id": null,
-    "live": true,
-    "videoId": "4r5jOcl7ZEM",
-    "url": "https://www.youtube.com/watch?v=4r5jOcl7ZEM",
+    "live": false,
+    "videoId": null,
+    "url": null,
     "title": null,
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-24T08:23:25Z"
+    "fetchedAt": "2026-12-24T15:53:44Z"
   },
   {
     "name": "Newsroom Africa",
     "group": "News",
-    "source": "youtube",
+    "source": null,
     "source_id": null,
-    "live": true,
-    "videoId": "oo9eq0UoaDw",
-    "url": "https://www.youtube.com/watch?v=oo9eq0UoaDw",
+    "live": false,
+    "videoId": null,
+    "url": null,
     "title": null,
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-24T08:23:28Z"
+    "fetchedAt": "2026-12-24T15:55:07Z"
   },
   {
     "name": "BBC News",
     "group": "News",
-    "source": "youtube",
+    "source": null,
     "source_id": null,
-    "live": true,
-    "videoId": "EWx1POarkRA",
-    "url": "https://www.youtube.com/watch?v=EWx1POarkRA",
+    "live": false,
+    "videoId": null,
+    "url": null,
     "title": null,
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-24T08:23:32Z"
+    "fetchedAt": "2026-12-24T15:56:31Z"
   },
   {
     "name": "CNN",
     "group": "News",
-    "source": "youtube",
+    "source": null,
     "source_id": null,
-    "live": true,
-    "videoId": "dK9HlocvLwQ",
-    "url": "https://www.youtube.com/watch?v=dK9HlocvLwQ",
+    "live": false,
+    "videoId": null,
+    "url": null,
     "title": null,
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-24T08:23:36Z"
+    "fetchedAt": "2026-12-24T15:57:54Z"
   },
   {
     "name": "Al Jazeera English",
     "group": "News",
-    "source": "youtube",
+    "source": null,
     "source_id": null,
-    "live": true,
-    "videoId": "gCNeDWCI0vo",
-    "url": "https://www.youtube.com/watch?v=gCNeDWCI0vo",
+    "live": false,
+    "videoId": null,
+    "url": null,
     "title": null,
     "thumbnail": null,
     "startedAt": null,
-    "viewers": 7983,
-    "fetchedAt": "2026-12-24T08:23:39Z"
+    "viewers": null,
+    "fetchedAt": "2026-12-24T15:59:17Z"
   },
   {
     "name": "DW News",
@@ -89,13 +89,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "4C9pn5lqY30",
-    "url": "https://www.youtube.com/watch?v=4C9pn5lqY30",
-    "title": null,
-    "thumbnail": null,
+    "videoId": "Jh2unWUm00E",
+    "url": "https://www.youtube.com/watch?v=Jh2unWUm00E",
+    "title": "Musk's SpaceX announces restrictions on Ukraine's Starlink use | DW News",
+    "thumbnail": "https://i.ytimg.com/vi/Jh2unWUm00E/maxresdefault.jpg",
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-24T08:23:42Z"
+    "fetchedAt": "2026-12-24T15:59:20Z"
   },
   {
     "name": "Sky News",
@@ -103,13 +103,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "k6hRL0F2aok",
-    "url": "https://www.youtube.com/watch?v=k6hRL0F2aok",
-    "title": null,
-    "thumbnail": null,
+    "videoId": "veC0f8HXoXQ",
+    "url": "https://www.youtube.com/watch?v=veC0f8HXoXQ",
+    "title": "Ukraine and Russia observe Christmas ceasefire after deadly Russian assault",
+    "thumbnail": "https://i.ytimg.com/vi/veC0f8HXoXQ/maxresdefault.jpg",
     "startedAt": null,
-    "viewers": 575,
-    "fetchedAt": "2026-12-24T08:23:45Z"
+    "viewers": null,
+    "fetchedAt": "2026-12-24T15:59:27Z"
   },
   {
     "name": "France 24 English",
@@ -119,11 +119,11 @@
     "live": true,
     "videoId": "avS5VX-A9Hc",
     "url": "https://www.youtube.com/watch?v=avS5VX-A9Hc",
-    "title": null,
-    "thumbnail": null,
+    "title": "Meta faces $1.4 trillion lawsuit • FRANCE 24 English",
+    "thumbnail": "https://i.ytimg.com/vi/avS5VX-A9Hc/maxresdefault.jpg",
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-24T08:23:49Z"
+    "fetchedAt": "2026-12-24T15:59:31Z"
   },
   {
     "name": "Reuters",
@@ -131,13 +131,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "XPxJBwSUrDk",
-    "url": "https://www.youtube.com/watch?v=XPxJBwSUrDk",
-    "title": null,
-    "thumbnail": null,
-    "startedAt": null,
-    "viewers": 10,
-    "fetchedAt": "2026-12-24T08:23:52Z"
+    "videoId": "prlMmN_7aIo",
+    "url": "https://www.youtube.com/watch?v=prlMmN_7aIo",
+    "title": "LIVE: NORAD tracks Santa Claus 🎅🛷",
+    "thumbnail": "https://i.ytimg.com/vi/prlMmN_7aIo/maxresdefault.jpg?v=6b2d00b8",
+    "startedAt": "2026-12-24T11:10:07+00:00",
+    "viewers": 90,
+    "fetchedAt": "2026-12-24T15:59:35Z"
   },
   {
     "name": "The New York Times",
@@ -147,11 +147,11 @@
     "live": true,
     "videoId": "0d55jnYxPho",
     "url": "https://www.youtube.com/watch?v=0d55jnYxPho",
-    "title": null,
-    "thumbnail": null,
+    "title": "How SNAP Cuts Left This Family Without Support at Christmas",
+    "thumbnail": "https://i.ytimg.com/vi/0d55jnYxPho/maxresdefault.jpg",
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-24T08:23:56Z"
+    "fetchedAt": "2026-12-24T15:59:38Z"
   },
   {
     "name": "Al Jazeera Mubasher",
@@ -159,12 +159,12 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "_q3acegk-bA",
-    "url": "https://www.youtube.com/watch?v=_q3acegk-bA",
-    "title": null,
-    "thumbnail": null,
-    "startedAt": null,
+    "videoId": "Bqvm0UZ4c7w",
+    "url": "https://www.youtube.com/watch?v=Bqvm0UZ4c7w",
+    "title": "Aljazeera Mubasher Live Stream",
+    "thumbnail": "https://i.ytimg.com/vi/Bqvm0UZ4c7w/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGFYgZShZMA8=&rs=AOn4CLApgGO0NPA6FJV6FfCFLs1w0k03uA",
+    "startedAt": "2015-12-31T13:07:31+00:00",
     "viewers": null,
-    "fetchedAt": "2026-12-24T08:23:59Z"
+    "fetchedAt": "2026-12-24T15:59:42Z"
   }
 ]
