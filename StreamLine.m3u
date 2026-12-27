@@ -45,7 +45,7 @@ http://edge02.cdn.omxx.net/live/en/us/unit/nick_jr/index.m3u8
 #EXTINF:-1 tvg-chno="011" tvg-id="" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s12131_dark_360w_270h.png" group-title="Kids", Cartoon Network 🇭🇰 (skygo)
 https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8
 
-#EXTINF:-1 tvg-chno="012" tvg-id="Disney.XD.us2" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/disney-xd-us.png?raw=true" group-title="Kids" , Disney XD 🇺🇸
+#EXTINF:-1 tvg-chno="012" tvg-id="Disney.XD.us2" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/disney-xd-us.png?raw=true" group-title="Kids" , Disney XD 🇺🇸 (edge02.cdn.omxx.net)
 http://edge02.cdn.omxx.net/live/en/us/unit/disney_xd/index.m3u8
 
 #EXTINF:-1 tvg-chno="013" tvg-id="Nickelodeon.HD.us2" tvg-name="Nickelodeon East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/ad/NICK2023.png" group-title="Kids",Nickelodeon East 🇺🇸
@@ -708,7 +708,8 @@ https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-
 
 # ===== Sports Mix =====
 #EXTINF:-1 tvg-id="Fox.501.au" tvg-name="Fox Sports 501" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/fox-sports.png" channel-id="Fox.501.au"  group-title="Sports Mix",Fox Sports 501 🇦🇺 (rgkkw)
-https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/4748.ts
+#https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/4748.ts
+https://byphdgllyk.gpcdn.net/hls/deeptotv/index.m3u8
 
 #EXTINF:-1 tvg-chno="" tvg-id=""  tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/live_a_sports.webp" group-title="Sports Mix", A Sports 🇵🇰 (playztv)
 
