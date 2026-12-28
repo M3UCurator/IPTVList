@@ -258,6 +258,9 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-fox11losangelesktt
 
 #EXTINF:-1 tvg-id="foxwnyw.us"  tvg-logo="http://pirostv.lat:8080/images/LEIDO0TYILZMib3QdPsaSAFGN1q83WZ77m3-laKosmZjdaDnXhkk5Ksg-fTPxxZGA-E3KSei1gXNc_satVW_gnK1RbENg1-43RjN3fT_gis.jpg" group-title="World TV", Fox NY 🇺🇸 (amagi)
 
+#EXTINF:-1 tvg-id="WNBC471.us@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/WNBC_4_NY.svg/960px-WNBC_4_NY.svg.png" group-title="Undefined", NBC NY WNBC-DT1 🇺🇸 (cloudfront)
+https://d368vp0qqzvkid.cloudfront.net/11603/88889709/hls/master.m3u8?ads.xumo_channelId=88889709a&ads.xumo_ifaType=&ads.xumo_providerId=3816&ads.xumo_providerName=NBCNNY
+
 #EXTINF:-1 tvg-id="DiscoveryChannel.uk@UK" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb2401.png" roup-title="Documentary",Discovery Channel 🇬🇧 (85.237.89.70)
 http://85.237.89.70:9590/uk-s/Discovery-Channel/index.m3u8
 
