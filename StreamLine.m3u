@@ -205,10 +205,10 @@ http://edge01.cdn.omxx.net/live/en/uk/bbc/bbc_1_hd/index.m3u8
 https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_two/live.livx/playlist.m3u8
 http://edge01.cdn.omxx.net/live/en/uk/bbc/bbc_2/index.m3u8
 
-#EXTINF:-1 tvg-chno="102" tvg-id="BBC.Three.HD.uk" tvg-name="BBC 3" tvg-logo="https://github.com/iprtl/tv-logos/blob/main/countries/united-kingdom/bbc-three-uk.png?raw=true" group-title="World TV", BBC 3 🇬🇧 (alphaxpanel)
+#EXTINF:-1 tvg-chno="102" tvg-id="BBC.Three.HD.uk" tvg-name="BBC 3" tvg-logo="https://github.com/iprtl/tv-logos/blob/main/countries/united-kingdom/bbc-three-uk.png?raw=true" group-title="World TV", BBC 3 🇬🇧 (edge01.cdn.omxx)
 #http://41.205.77.102/BBC-THREE/index.m3u8
-http://alphaxpanel.com:80/hclenander@gmail.com/aha7rkNaPm/276749
 http://edge01.cdn.omxx.net/live/en/uk/bbc/bbc_3_hd/index.m3u8
+http://alphaxpanel.com:80/hclenander@gmail.com/aha7rkNaPm/276749
 
 #EXTINF:-1 tvg-chno="103" cuid=""  tvg-id="ITV1.HD.uk"  tvg-logo="https://github.com/iprtl/tv-logos/blob/main/countries/united-kingdom/itv-1-uk.png?raw=true" group-title="World TV", ITV 🇬🇧 (85.237.89.70)
 #http://18d3f41f.cbilant.com/iptv/AL5DDQ6V95N4M8/19185/index.m3u8
