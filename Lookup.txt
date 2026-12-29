@@ -1,6 +1,18 @@
+112
+113
 21715a5cde47c83c6eeb617b5f1b4b3d000c5dd525df37da98057d3537dd656e
 21d5b003297ff0a7235df8874b46516ad9188895b6a74ec801efc4fa11b2e03d
 2585d32ad4c5a0ededb7a66a33d92e34dd2ecb57819343c739df23c17bc7a056
+322
+333
+334
+335
+336
+337
+338
+339
+340
+341
 3663
 3664
 5Gold.il@SD
@@ -23,13 +35,11 @@ BBCDrama.uk@US
 beIN.Sports.USA.HD.us2
 beinsports.us
 beINSports1Turk.tr@SD
-beINSports3.qa
 BEKSports.us@West
 Cartoonito.uk@SD
 CBC.News.Network.HD.ca2
 CBS TV
 CBS.News.National.Stream.us2
-CBS.Sports.Network.HD.us2
 CBS.Streaming.SD.East.feed.us2
 CBS.us@KCCI
 CBSSportsGolazoNetwork.us@SD
@@ -67,7 +77,6 @@ FreeTVMoviesRomantic.il@SD
 FreeTVMoviesThriller.il@SD
 FTFSports.us@SD
 FuboSportsNetwork.us@HD
-FuboSportsNetwork.us@SD
 FunBoxUHD.nl@SD
 Game.Show.Network.HD.us2
 GameShowCentral.us@SD
@@ -98,13 +107,9 @@ MoviesThriller.sa@SD
 NBC News NOW
 NBC.Comedy.Vault.us2
 NBC.East.Stream.us2
-NBC.Sports.Bay.Area.HD.us2
-NBC.Sports.Boston.HD.us2
 NBC.Sports.California.SAT.us2
 NBC.Sports.Philadelphia.HD.us2
 NBC.us@KSHBTV
-nbcsportsboston.us
-nbcsportscalifornia.us
 NBCSportsNOW.us@SD
 nbcsportsphiladelphia.us
 NHKWorldJapan.jp
@@ -122,7 +127,6 @@ plex.tv.Bounce.XL.plex
 plex.tv.BritBox.Mysteries.plex
 plex.tv.CW.Forever.plex
 plex.tv.CW.Gold.plex
-plex.tv.Ebony.TV.by.Lionsgate.plex
 plex.tv.Get.Factual.plex
 plex.tv.REELZ.Famous.&amp;.Infamous.plex
 plex.tv.Spark.TV.Light.&amp;.Love.plex
@@ -168,4 +172,5 @@ wedotvBigStories.ch@INT
 WildEarth.za
 Wion.in
 WNBC-DT.us_locals1
+WNBC471.us@HD
 WTVJDT1.us
