@@ -11,7 +11,7 @@
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-30T06:59:33Z"
+    "fetchedAt": "2026-12-30T14:58:31Z"
   },
   {
     "name": "Newslive SA",
@@ -19,13 +19,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "cDZo0zGo2CU",
-    "url": "https://www.youtube.com/watch?v=cDZo0zGo2CU",
+    "videoId": "vhoJmnj2jGs",
+    "url": "https://www.youtube.com/watch?v=vhoJmnj2jGs",
     "title": null,
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-30T06:59:36Z"
+    "fetchedAt": "2026-12-30T14:58:35Z"
   },
   {
     "name": "Newsroom Africa",
@@ -39,7 +39,7 @@
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-30T06:59:39Z"
+    "fetchedAt": "2026-12-30T14:58:38Z"
   },
   {
     "name": "BBC News",
@@ -47,13 +47,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "-NabWfv-VdA",
-    "url": "https://www.youtube.com/watch?v=-NabWfv-VdA",
+    "videoId": "x4hi0q_yyLo",
+    "url": "https://www.youtube.com/watch?v=x4hi0q_yyLo",
     "title": null,
     "thumbnail": null,
     "startedAt": null,
-    "viewers": 147,
-    "fetchedAt": "2026-12-30T06:59:43Z"
+    "viewers": null,
+    "fetchedAt": "2026-12-30T14:58:42Z"
   },
   {
     "name": "CNN",
@@ -61,13 +61,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "abo71dut-Hg",
-    "url": "https://www.youtube.com/watch?v=abo71dut-Hg",
-    "title": null,
-    "thumbnail": null,
-    "startedAt": null,
+    "videoId": "iul6RjxG3os",
+    "url": "https://www.youtube.com/watch?v=iul6RjxG3os",
+    "title": "Hello 2027! CNN kicks off New Year’s Eve with live celebrations in Memphis, Miami and New York City",
+    "thumbnail": "https://i.ytimg.com/vi/iul6RjxG3os/maxresdefault.jpg?v=6b350cd0",
+    "startedAt": "2027-01-01T00:00:00+00:00",
     "viewers": null,
-    "fetchedAt": "2026-12-30T06:59:46Z"
+    "fetchedAt": "2026-12-30T14:58:45Z"
   },
   {
     "name": "Al Jazeera English",
@@ -80,8 +80,8 @@
     "title": null,
     "thumbnail": null,
     "startedAt": null,
-    "viewers": 8888,
-    "fetchedAt": "2026-12-30T06:59:50Z"
+    "viewers": 8872,
+    "fetchedAt": "2026-12-30T14:58:49Z"
   },
   {
     "name": "DW News",
@@ -89,13 +89,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "Ol91XPC2ku0",
-    "url": "https://www.youtube.com/watch?v=Ol91XPC2ku0",
+    "videoId": "WV_C2sHBh8A",
+    "url": "https://www.youtube.com/watch?v=WV_C2sHBh8A",
     "title": null,
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-30T06:59:53Z"
+    "fetchedAt": "2026-12-30T14:58:53Z"
   },
   {
     "name": "Sky News",
@@ -103,13 +103,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "W-5CBV07fOU",
-    "url": "https://www.youtube.com/watch?v=W-5CBV07fOU",
+    "videoId": "n5JqLsm44KQ",
+    "url": "https://www.youtube.com/watch?v=n5JqLsm44KQ",
     "title": null,
     "thumbnail": null,
     "startedAt": null,
-    "viewers": 99,
-    "fetchedAt": "2026-12-30T06:59:57Z"
+    "viewers": 92,
+    "fetchedAt": "2026-12-30T14:58:56Z"
   },
   {
     "name": "France 24 English",
@@ -117,13 +117,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "RxrEET7CmEA",
-    "url": "https://www.youtube.com/watch?v=RxrEET7CmEA",
+    "videoId": "BfBPs8Etib8",
+    "url": "https://www.youtube.com/watch?v=BfBPs8Etib8",
     "title": null,
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-30T07:00:00Z"
+    "fetchedAt": "2026-12-30T14:59:00Z"
   },
   {
     "name": "Reuters",
@@ -131,13 +131,13 @@
     "source": "youtube",
     "source_id": null,
     "live": true,
-    "videoId": "uLcdUbKB2pw",
-    "url": "https://www.youtube.com/watch?v=uLcdUbKB2pw",
+    "videoId": "0ahuWjIoFVc",
+    "url": "https://www.youtube.com/watch?v=0ahuWjIoFVc",
     "title": null,
     "thumbnail": null,
     "startedAt": null,
-    "viewers": null,
-    "fetchedAt": "2026-12-30T07:00:04Z"
+    "viewers": 26,
+    "fetchedAt": "2026-12-30T14:59:04Z"
   },
   {
     "name": "The New York Times",
@@ -151,7 +151,7 @@
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-30T07:00:07Z"
+    "fetchedAt": "2026-12-30T14:59:08Z"
   },
   {
     "name": "Al Jazeera Mubasher",
@@ -165,6 +165,6 @@
     "thumbnail": null,
     "startedAt": null,
     "viewers": null,
-    "fetchedAt": "2026-12-30T07:00:10Z"
+    "fetchedAt": "2026-12-30T14:59:11Z"
   }
 ]
