@@ -11,8 +11,6 @@
 337
 338
 339
-340
-341
 3663
 3664
 5Gold.il@SD
@@ -32,7 +30,6 @@ BBC.One.Lon.HD.uk
 BBC.Three.HD.uk
 BBC.Two.HD.uk
 BBCDrama.uk@US
-beIN.Sports.USA.HD.us2
 beinsports.us
 beINSports1Turk.tr@SD
 BEKSports.us@West
@@ -52,8 +49,6 @@ Create.us
 Crime & Justice
 Crime360.us
 DiscoveryChannel.uk@UK
-Disney.Junior.HD.us2
-Disney.XD.us2
 DW.English.de
 ESPN.us@HD
 ESPN2.us@HD
@@ -65,7 +60,6 @@ Fox.us
 FoxSportsNews.au
 foxwnyw.us
 FRANCE.24.HD.uk
-Freeform.us@East
 FreeTVMovies10Stars.il@SD
 FreeTVMoviesAction.il@SD
 FreeTVMoviesComedy.il@SD
@@ -86,6 +80,7 @@ GolazoNetwork.us@SD
 Hallmark.Channel.HD.us2
 History Hunters
 History2.cz@SD
+IONPlus.us@East
 ITV1.HD.uk
 ITV2.HD.uk
 ITV3.HD.uk
@@ -116,11 +111,6 @@ NHKWorldJapan.jp
 Nickelodeon.HD.us2
 NickJr.us@East
 OSNFamily.ae@SD
-OSNMoviesAction.ae@SD
-OSNMoviesHollywood.ae@SD
-OSNSeriesPrime.ae@SD
-OSNShowcase.ae@SD
-OSNShowcaseClassics.ae@SD
 PBS.Kids.Stream.us2
 plex.tv.beIN.SPORTS.XTRA.plex
 plex.tv.Bounce.XL.plex
@@ -142,10 +132,7 @@ SABC.Lehae.za
 SABC.News.za
 SABC.Sport.za
 Scripps News
-Showtime2.us@East
 Sky.News.HD.uk
-SkyCinemaComedy.it@SD
-SkyCinemaDrama.it@SD
 SkySp.PL.HD.uk
 Sony One Comedy HITS
 SonyMovies.us@SD
@@ -156,7 +143,6 @@ TennisChannel.us@Plus2
 TennisChannel.us@SD
 TGJunior.us@SD
 TheJamieOliverChannel.us
-TheMovieChannel.us@East
 TLC.us@East
 TNTSports1.uk@SD
 TNTSports2.uk@SD
