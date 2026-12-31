@@ -48,10 +48,10 @@ http://62.210.114.45:4321/stream/nickth/stream.m3u8/stream.m3u8/stream2994.ts
 #EXTINF:-1 tvg-chno="023" tvg-id="" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s12131_dark_360w_270h.png" group-title="Kids", Cartoon Network 🇭🇰 (skygo)
 https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8
 
-#EXTINF:-1 tvg-chno="024" tvg-id="Disney.XD.us2" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/disney-xd-us.png?raw=true" group-title="Kids" , Disney XD 🇺🇸 (edge02.cdn.omxx)
+#DISABLE #EXTINF:-1 tvg-chno="024" tvg-id="Disney.XD.us2" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/disney-xd-us.png?raw=true" group-title="Kids" , Disney XD 🇺🇸 (edge02.cdn.omxx)
 http://edge02.cdn.omxx.net/live/en/us/unit/disney_xd/index.m3u8
 
-#EXTINF:-1 tvg-chno="025" tvg-id="Disney.Junior.HD.us2" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/disney-jr-us.png?raw=true" group-title="Kids", Disney Junior 🇺🇸 (edge02.cdn.omxx)
+#DISABLE #EXTINF:-1 tvg-chno="025" tvg-id="Disney.Junior.HD.us2" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/disney-jr-us.png?raw=true" group-title="Kids", Disney Junior 🇺🇸 (edge02.cdn.omxx)
 http://edge02.cdn.omxx.net/live/en/us/unit/disney_junior/index.m3u8
 
 #EXTINF:-1 tvg-chno="026" tvg-id="" tvg-logo="https://www.pngall.com/wp-content/uploads/15/Disney-Channel-Logo-No-Background.png" group-title="4.30.180.36",Disney Channel 🇺🇸 (4.30.180.36)
@@ -269,11 +269,11 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-fox11losangelesktt
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 #http://4.30.180.36:8420/usa/index.m3u8?token=test
 
-#EXTINF:-1 tvg-chno="119" tvg-id="USA.Network.HD.us2" tvg-name="USA Network" tvg-logo="http://pirostv.lat:8080/images/c0c6a843b787e3af887c5e61f5a16d3f.png" group-title="World TV", USA Network 🇺🇸 (edge01.cdn.omxx)
+#DISABLE  #EXTINF:-1 tvg-chno="119" tvg-id="USA.Network.HD.us2" tvg-name="USA Network" tvg-logo="http://pirostv.lat:8080/images/c0c6a843b787e3af887c5e61f5a16d3f.png" group-title="World TV", USA Network 🇺🇸 (edge01.cdn.omxx)
 #https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf63/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjYzOjE3OTgwMzg2MDYyNzA6Y2RubGl2ZXR2LnR2OmE1ODQ0YTI5ZjlmMTY5NzkuOWVkMzY5MjViMTkxYTFhNWMwOWZkZjM1NTk2YTZkYjE5YWEwOTIyMGY1OWYzOTE5ZjhhZjI3OGQwODMyNzdiMA
 http://edge01.cdn.omxx.net/live/en/us/unit/usa_network/index.m3u8
 
-#EXTINF:-1 tvg-chno="120" tvg-id="" tvg-logo="http://epg.one/img/2342.png" group-title="World TV", USA Network 🇺🇸 (kazmazpaz)
+#DISABLE  #EXTINF:-1 tvg-chno="120" tvg-id="" tvg-logo="http://epg.one/img/2342.png" group-title="World TV", USA Network 🇺🇸 (kazmazpaz)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://88b9da48.kazmazpaz.ru
 http://88b9da48.kazmazpaz.ru/iptv/H9QPUTMHUAMY5Y/1101/index.m3u8
@@ -439,7 +439,7 @@ https://cb0c87cc605942ff9766a4e6744bbadc.mediatailor.us-east-1.amazonaws.com/v1/
 #EXTINF:-1 tvg-chno="172"  tvg-id="AdventureEarth.de@SD" tvg-name="Adventure Earth" tvg-logo="https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/adventureearth_white.png" group-title="World TV",Adventure Earth 🇺🇸 (amazonaws)
 https://a57e9c69976649b582a8d7604c00e69a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AdventureEarth/playlist.m3u8
 
-#EXTINF:-1 tvg-chno="173"  tvg-id="Freeform.us@East" tvg-logo="https://i.ibb.co/qYtLJt8Q/IMG-2280.png" group-title="World TV",Freeform (edge02.cdn.omxx)
+#DISABLE #EXTINF:-1 tvg-chno="173"  tvg-id="Freeform.us@East" tvg-logo="https://i.ibb.co/qYtLJt8Q/IMG-2280.png" group-title="World TV",Freeform (edge02.cdn.omxx)
 http://edge02.cdn.omxx.net/live/en/us/unit/freeform/index.m3u8
 
 
@@ -633,12 +633,12 @@ https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/tsn4.m3u8
 #EXTINF:-1 tvg-chno="317"  group-title="Sports Mix" tvg-id="3664" tvg-logo="http://epg.one/img2/88030.png" ,TSN 5 (jrpahe-de)
 https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/tsn5.m3u8
 
-#EXTINF:-1 tvg-chno="318" tvg-id="beIN.Sports.USA.HD.us2" tvg-logo="https://s3.aynaott.com/storage/04a56bc13c4c486ad4a4d82a1e00fd73" tvg-country="us" tvg-language="en" group-title="Sports Mix",beIN Sports USA 🇺🇸 (edge01.cdn.omxx)
+#DISABLE  #EXTINF:-1 tvg-chno="318" tvg-id="beIN.Sports.USA.HD.us2" tvg-logo="https://s3.aynaott.com/storage/04a56bc13c4c486ad4a4d82a1e00fd73" tvg-country="us" tvg-language="en" group-title="Sports Mix",beIN Sports USA 🇺🇸 (edge01.cdn.omxx)
 http://edge01.cdn.omxx.net/live/en/us/unit/bein_sports/index.m3u8
 
 #EXTINF:-1 tvg-chno="319" tvg-id="beinsports.us" tvg-logo="https://d1yjjnpx0p53s8.cloudfront.net/styles/logo-thumbnail/s3/032015/bein_sport_0.png?itok=bInPGhZh" group-title="Sports Mix", Bein Sports USA 🇺🇸 
 
-#EXTINF:-1 tvg-chno="320" tvg-logo="http://s3.i3ns.net/portal/picon/2021-05/72095cc224b3bf8c2b76b69f41363823.png" group-title="Sports Mix", beIN 1 ENG 🇶🇦 (edge01.cdn.omxx)
+#DISABLE #EXTINF:-1 tvg-chno="320" tvg-logo="http://s3.i3ns.net/portal/picon/2021-05/72095cc224b3bf8c2b76b69f41363823.png" group-title="Sports Mix", beIN 1 ENG 🇶🇦 (edge01.cdn.omxx)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 #EXTVLCOPT:network-caching=1000
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_en_hd/index.m3u8
@@ -676,12 +676,12 @@ http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/89342.ts
 
 #EXTINF:-1 tvg-id="339" tvg-chno="" tvg-id="NBC.Sports.Boston.HD.us2" tvg-name="NBC Sports Boston" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s49198_dark_360w_270h.png" group-title="Sports Mix",NBC Sports Boston 🇺🇸 (tvnow.st)
 
-#EXTINF:-1 tvg-id="340" tvg-id="nbcsportsboston.us"  tvg-logo="http://pirostv.lat:8080/images/LEIDO0TYILZMib3QdPsaSFbiaIDatwRiEYgBK07TGBgyip0J5fcRsxIyJ-TJ_zS70_3nwC4cLFixRzexZHu2WhJyo08_vwPKSn24ouQuDeg.jpg" group-title="Sports Mix", NBC Sports Boston 
+#DISABLE #EXTINF:-1 tvg-id="340" tvg-id="nbcsportsboston.us"  tvg-logo="http://pirostv.lat:8080/images/LEIDO0TYILZMib3QdPsaSFbiaIDatwRiEYgBK07TGBgyip0J5fcRsxIyJ-TJ_zS70_3nwC4cLFixRzexZHu2WhJyo08_vwPKSn24ouQuDeg.jpg" group-title="Sports Mix", NBC Sports Boston 
 http://edge01.cdn.omxx.net/live/en/us/unit/nbc_sports_boston/index.m3u8
 
 #EXTINF:-1 tvg-chno="" tvg-id="NBC.Sports.California.SAT.us2" tvg-name="NBC Sports California" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s45540_dark_360w_270h.png" group-title="Sports Mix",NBC Sports California 🇺🇸 (tvnow.st)
 
-#EXTINF:-1 tvg-id="341"  tvg-id="nbcsportscalifornia.us"  tvg-logo="http://pirostv.lat:8080/images/LEIDO0TYILZMib3QdPsaSAFGN1q83WZ77m3-laKosmZ9m_mnu6DC3YIdE_j9BFecMlMVKaBulWH_HTL4p5U5pR0Pq5ZlREGDByJcpqhdEDI.jpg" group-title="Sports Mix"",NBC Sports California   
+#DISABLE #EXTINF:-1 tvg-id="341"  tvg-id="nbcsportscalifornia.us"  tvg-logo="http://pirostv.lat:8080/images/LEIDO0TYILZMib3QdPsaSAFGN1q83WZ77m3-laKosmZ9m_mnu6DC3YIdE_j9BFecMlMVKaBulWH_HTL4p5U5pR0Pq5ZlREGDByJcpqhdEDI.jpg" group-title="Sports Mix"",NBC Sports California   
 http://edge01.cdn.omxx.net/live/en/us/unit/nbc_sports_california/index.m3u8
 
 #EXTINF:-1 tvg-chno="342" tvg-id="NBC.Sports.Philadelphia.HD.us2" tvg-name="NBC Sports Philadelphia" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s32571_dark_360w_270h.png" group-title="Sports Mix",NBC Sports Philadelphia 🇺🇸 (85.237.89.160)
@@ -793,7 +793,7 @@ http://web.onair-radio.eu:1935/video/video/playlist.m3u8
 
 
 # ===== Movies =====
-#EXTINF:-1 tvg-chno="500" tvg-id="TheMovieChannel.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/The_Movie_Channel.svg/960px-The_Movie_Channel.svg.png" group-title="Movies",The Movie Channel (720p)
+#DISABLE #EXTINF:-1 tvg-chno="500" tvg-id="TheMovieChannel.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/The_Movie_Channel.svg/960px-The_Movie_Channel.svg.png" group-title="Movies",The Movie Channel (720p)
 http://edge02.cdn.omxx.net/live/en/us/unit/the_movie_channel/index.m3u8
 
 #EXTINF:-1 tvg-chno="501" tvg-id="MoviesThriller.sa@SD" tvg-logo="https://i.imgur.com/JWihdcl.png" group-title="Movies",Movies Thriller (1080p)
@@ -853,34 +853,34 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_thriller/live.l
 #EXTINF:-1 tvg-chno="519" tvg-logo="https://i.imgur.com/XD1Tpet.png" group-title="Movies",Star Action (85.237.89.159)
 http://85.237.89.159:3342/ar-s/STAR-Action-HD/index.m3u8
 
-#EXTINF:-1 tvg-chno="520" tvg-id="SkyCinemaComedy.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Sky_Cinema_Comedy_-_Logo_2021.svg/960px-Sky_Cinema_Comedy_-_Logo_2021.svg.png" group-title="Movies",Sky Cinema Comedy (edge02.cdn.omxx)
+#DISABLE #EXTINF:-1 tvg-chno="520" tvg-id="SkyCinemaComedy.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Sky_Cinema_Comedy_-_Logo_2021.svg/960px-Sky_Cinema_Comedy_-_Logo_2021.svg.png" group-title="Movies",Sky Cinema Comedy (edge02.cdn.omxx)
 http://edge02.cdn.omxx.net/live/it/it/unit/sky-cinema-comedy/index.m3u8
 
-#EXTINF:-1 tvg-chno="521"  tvg-id="SkyCinemaDrama.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Sky_Cinema_Drama_-_Logo_2021.svg/960px-Sky_Cinema_Drama_-_Logo_2021.svg.png" group-title="Movies",Sky Cinema Drama (edge02.cdn.omxx)
+#DISABLE #EXTINF:-1 tvg-chno="521"  tvg-id="SkyCinemaDrama.it@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Sky_Cinema_Drama_-_Logo_2021.svg/960px-Sky_Cinema_Drama_-_Logo_2021.svg.png" group-title="Movies",Sky Cinema Drama (edge02.cdn.omxx)
 http://edge02.cdn.omxx.net/live/it/it/unit/sky-cinema-drama/index.m3u8
 
 #EXTINF:-1 tvg-chno="522"  tvg-id="SonyMovies.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png" group-title="Movies",Sony Movies (edge02.cdn.omxx)
 https://a-cdn.klowdtv.com/live1/smc_720p/playlist.m3u8
 
-#EXTINF:-1 tvg-chno="523"  tvg-id="Showtime2.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Showtime_2.svg/960px-Showtime_2.svg.png" group-title="Movies",Showtime 2 (edge02.cdn.omxx)
+#DISABLE #EXTINF:-1 tvg-chno="523"  tvg-id="Showtime2.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Showtime_2.svg/960px-Showtime_2.svg.png" group-title="Movies",Showtime 2 (edge02.cdn.omxx)
 http://edge02.cdn.omxx.net/live/en/us/unit/showtime_2/index.m3u8
 
 #EXTINF:-1 tvg-chno="524"  tvg-id="OSNFamily.ae@SD" tvg-logo="https://i.imgur.com/UHKrdBL.png" group-title="Movies",OSN Family (1080p)
 http://edge02.cdn.omxx.net/live/ar/ae/osn/movies_Family/index.m3u8
 
-#EXTINF:-1 tvg-chno="525"  tvg-id="OSNMoviesAction.ae@SD" tvg-logo="https://i.imgur.com/uOzyKup.png" group-title="Movies",OSN Movies Action (1080p)
+#DISABLE #EXTINF:-1 tvg-chno="525"  tvg-id="OSNMoviesAction.ae@SD" tvg-logo="https://i.imgur.com/uOzyKup.png" group-title="Movies",OSN Movies Action (1080p)
 http://edge02.cdn.omxx.net/live/ar/ae/osn/movies_action/index.m3u8
 
-#EXTINF:-1 tvg-chno="526"  tvg-id="OSNMoviesHollywood.ae@SD" tvg-logo="https://i.imgur.com/ygywH3O.png" group-title="Movies",OSN Movies Hollywood (1080p)
+#DISABLE #EXTINF:-1 tvg-chno="526"  tvg-id="OSNMoviesHollywood.ae@SD" tvg-logo="https://i.imgur.com/ygywH3O.png" group-title="Movies",OSN Movies Hollywood (1080p)
 http://edge02.cdn.omxx.net/live/ar/ae/osn/movies_hollywood/index.m3u8
 
-#EXTINF:-1 tvg-chno="527"  tvg-id="OSNSeriesPrime.ae@SD" tvg-logo="https://i.imgur.com/5UO3QHi.png" group-title="Movies",OSN Series Prime (1080p)
+#DISABLE #EXTINF:-1 tvg-chno="527"  tvg-id="OSNSeriesPrime.ae@SD" tvg-logo="https://i.imgur.com/5UO3QHi.png" group-title="Movies",OSN Series Prime (1080p)
 http://edge02.cdn.omxx.net/live/ar/ae/osn/crime/index.m3u8
 
-#EXTINF:-1 tvg-chno="528"  tvg-id="OSNShowcase.ae@SD" tvg-logo="https://i.imgur.com/o43yDem.png" group-title="Movies",OSN Showcase (720p)
+#DISABLE #EXTINF:-1 tvg-chno="528"  tvg-id="OSNShowcase.ae@SD" tvg-logo="https://i.imgur.com/o43yDem.png" group-title="Movies",OSN Showcase (720p)
 http://edge02.cdn.omxx.net/live/ar/ae/osn/showcase/index.m3u8
 
-#EXTINF:-1 tvg-chno="529"  tvg-id="OSNShowcaseClassics.ae@SD" tvg-logo="https://www.ooredoo.qa/web/wp-content/uploads/2025/01/OSNtv-Showcase-classic-494-wob.png" group-title="Movies",OSN Showcase Classics (1080p)
+#DISABLE #EXTINF:-1 tvg-chno="529"  tvg-id="OSNShowcaseClassics.ae@SD" tvg-logo="https://www.ooredoo.qa/web/wp-content/uploads/2025/01/OSNtv-Showcase-classic-494-wob.png" group-title="Movies",OSN Showcase Classics (1080p)
 http://edge02.cdn.omxx.net/live/ar/ae/osn/showcase_classics/index.m3u8
 
 
