@@ -183,7 +183,8 @@ https://d1si3n1st4nkgb.cloudfront.net/10502/88896001/hls/master.m3u8?ads.xumo_ch
 https://streamer2.nexgen.bz/NBC/index.m3u8
 
 #EXTINF:-1 tvg-chno="087"  tvg-id="Scripps News" tvg-name="Scripps News" tvg-logo="https://i.imgur.com/W0Jvi5o.png" group-title="News",Scripps News 🇺🇸 (akamized)
-https://aka-live1050.delivery.roku.com/a48b72c9-5755-4ede-9dac-9e51e4ca5cc8/t2-origin/out/v1/live.m3u8
+#https://aka-live1050.delivery.roku.com/a48b72c9-5755-4ede-9dac-9e51e4ca5cc8/t2-origin/out/v1/live.m3u8
+https://aegis-cloudfront-1.tubi.video/7e1c26b7-7975-4240-9a4f-480eaa8f3ea4/playlist.m3u8
 
 #EXTINF:-1 tvg-chno="088"   tvg-id="" tvg-logo="" group-title="News" tvg-logo="https://imgx.fubo.tv/station_logos/fox_c.png", FOX 5 🇺🇸 (cloudfront)
 
@@ -277,6 +278,9 @@ http://edge01.cdn.omxx.net/live/en/us/unit/usa_network/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://88b9da48.kazmazpaz.ru
 http://88b9da48.kazmazpaz.ru/iptv/H9QPUTMHUAMY5Y/1101/index.m3u8
+
+#EXTINF:-1 tvg-chno="120"  tvg-id="IONPlus.us@East" tvg-logo="https://i.imgur.com/1dgCvNE.png" group-title="Entertainment",ION Plus 🇺🇸 (amagi)
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-ionplus-tablo/playlist.m3u8
 
 
 
